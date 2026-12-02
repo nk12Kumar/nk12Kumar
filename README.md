@@ -12,12 +12,12 @@ non-technical person can run — a portable `.exe` or a page they can open in a 
 
 <table>
   <tr>
-    <td width="50%"><img src="assets/factooooo.png" alt="Factooooo — dashboard with work orders"><br><sub><b>Factooooo</b> — a factory floor's maintenance on one PC</sub></td>
-    <td width="50%"><img src="assets/cachyos.jpg" alt="CachyOS Switch — the CachyOS desktop running in a window on Windows"><br><sub><b>CachyOS Switch</b> — a whole Linux desktop, one window</sub></td>
+    <td width="50%"><img src="assets/tile-factooooo.png" alt="Factooooo — dashboard with work orders"><br><sub><b>Factooooo</b> — a factory floor's maintenance on one PC</sub></td>
+    <td width="50%"><img src="assets/tile-cachyos.png" alt="CachyOS Switch — the CachyOS desktop running in a window on Windows"><br><sub><b>CachyOS Switch</b> — a whole Linux desktop, one window</sub></td>
   </tr>
   <tr>
-    <td width="50%"><img src="assets/driftbusters.png" alt="Driftbusters — controller diagnostics dashboard"><br><sub><b>Driftbusters</b> — is the stick drifting, or is it the game?</sub></td>
-    <td width="50%"><img src="assets/yazh.png" alt="Yazh — veena studio dashboard"><br><sub><b>Yazh</b> — students, lessons and fees for a veena teacher</sub></td>
+    <td width="50%"><img src="assets/tile-driftbusters.png" alt="Driftbusters — controller diagnostics dashboard"><br><sub><b>Driftbusters</b> — is the stick drifting, or is it the game?</sub></td>
+    <td width="50%"><img src="assets/tile-yazh.png" alt="Yazh — veena studio dashboard"><br><sub><b>Yazh</b> — students, lessons and fees for a veena teacher</sub></td>
   </tr>
 </table>
 
