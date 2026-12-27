@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" role="img" aria-label="E">
   <defs>
     <linearGradient id="g-enna-ragam" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#f59e0b"/><stop offset="1" stop-color="#92400e"/>
+      <stop offset="0" stop-color="#0ea5e9"/><stop offset="1" stop-color="#082f49"/>
     </linearGradient>
   </defs>
   <rect width="24" height="24" rx="6" fill="url(#g-enna-ragam)"/>

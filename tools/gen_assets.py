@@ -21,8 +21,8 @@ THEMES = {
         "text": "#e6edf3",
         "muted": "#8b949e",
         "line": "#30363d",
-        "accent": "#f0a04b",
-        "accent2": "#58a6ff",
+        "accent": "#3f9cff",
+        "accent2": "#7fc4ff",
         "grid": "#30363d",
     },
     "light": {
@@ -31,8 +31,8 @@ THEMES = {
         "text": "#1f2328",
         "muted": "#59636e",
         "line": "#d1d9e0",
-        "accent": "#b45309",
-        "accent2": "#0969da",
+        "accent": "#1058c7",
+        "accent2": "#0a6fd6",
         "grid": "#d1d9e0",
     },
 }
@@ -71,54 +71,6 @@ def mark(color: str, accent: str = BRAND) -> str:
 # --------------------------------------------------------------------------
 # Banner
 # --------------------------------------------------------------------------
-
-def banner(theme: str) -> str:
-    t = THEMES[theme]
-    w, h = 1200, 264
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img"
-     aria-label="Neeraj Kumar Neelamegam — founder of KRIVEN. Desktop software for factory floors, music rooms and messy desks.">
-  <defs>
-    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <path d="M28 0H0V28" fill="none" stroke="{t['grid']}" stroke-width="1"/>
-    </pattern>
-    <linearGradient id="badge" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#243244"/><stop offset="1" stop-color="#080b10"/>
-    </linearGradient>
-  </defs>
-
-  <rect width="{w}" height="{h}" fill="{t['bg']}"/>
-  <rect width="{w}" height="{h}" fill="url(#grid)" opacity="{0.07 if theme == 'dark' else 0.22}"/>
-  <rect x="0.5" y="0.5" width="{w - 1}" height="{h - 1}" fill="none" stroke="{t['line']}" opacity="0.7"/>
-
-  <!-- company mark -->
-  <rect x="64" y="84" width="96" height="96" rx="26" fill="url(#badge)" stroke="{t['line']}"/>
-  <rect x="64" y="84" width="96" height="96" rx="26" fill="none" stroke="{BRAND}" stroke-opacity="0.45"/>
-  <g transform="translate(64 84) scale(4)">{mark(t['accent'])}</g>
-
-  <!-- wordmark -->
-  <text x="180" y="124" font-family="{SANS}" font-size="40" font-weight="700" fill="{t['text']}" letter-spacing="-0.5">Neeraj Kumar Neelamegam</text>
-
-  <text x="180" y="157" font-family="{SANS}" font-size="17" fill="{t['muted']}">
-    <tspan fill="{BRAND}" font-weight="700" letter-spacing="0.6">KRIVEN</tspan><tspan> · a one-person software studio in Düsseldorf</tspan>
-  </text>
-
-  <text x="180" y="192" font-family="{SANS}" font-size="16" fill="{t['text']}" opacity="0.85">desktop software for factory floors, music rooms and messy desks</text>
-
-  <!-- workshop panel: three LEDs, like a machine faceplate -->
-  <g transform="translate(936 84)">
-    <rect x="0" y="0" width="200" height="96" rx="12" fill="{t['panel']}" stroke="{t['line']}"/>
-    <text x="18" y="26" font-family="{MONO}" font-size="10.5" fill="{t['muted']}" letter-spacing="1.4">WORKSHOP</text>
-    <text x="182" y="26" text-anchor="end" font-family="{MONO}" font-size="11" fill="{t['accent2']}" letter-spacing="1.4">ONLINE</text>
-    <circle cx="24" cy="48" r="5" fill="#3fb950"/>
-    <circle cx="48" cy="48" r="5" fill="{BRAND}">
-      <animate attributeName="opacity" values="1;0.25;1" dur="2.6s" repeatCount="indefinite"/>
-    </circle>
-    <circle cx="72" cy="48" r="5" fill="{t['muted']}" opacity="0.45"/>
-    <text x="18" y="78" font-family="{MONO}" font-size="10.5" fill="{t['muted']}" letter-spacing="0.8">one human · many .exes</text>
-  </g>
-</svg>
-"""
-
 
 # --------------------------------------------------------------------------
 # Link chips
@@ -162,14 +114,14 @@ LETTERS = {
 }
 
 LOGOS = {
-    "factooooo": ("#3b82f6", "#1e3a8a"),
-    "driftbusters": ("#8b5cf6", "#4c1d95"),
-    "enna-ragam": ("#f59e0b", "#92400e"),
-    "yazh": ("#10b981", "#065f46"),
-    "cachyos": ("#06b6d4", "#155e75"),
-    "kisukisu": ("#ec4899", "#831843"),
-    "lilt": ("#f97316", "#9a3412"),
-    "dual-boot": ("#94a3b8", "#334155"),
+    "factooooo": ("#3b82f6", "#12234a"),
+    "driftbusters": ("#6366f1", "#1b1b4b"),
+    "enna-ragam": ("#0ea5e9", "#082f49"),
+    "yazh": ("#22d3ee", "#0b3b4a"),
+    "cachyos": ("#38bdf8", "#0b2a44"),
+    "kisukisu": ("#818cf8", "#1e1b4b"),
+    "lilt": ("#7dd3fc", "#0c3550"),
+    "dual-boot": ("#94a3b8", "#1e293b"),
 }
 
 
@@ -247,7 +199,6 @@ def workshop(theme: str) -> str:
 
 def main() -> None:
     for theme in ("dark", "light"):
-        write(ASSETS / f"kriven-banner-{theme}.svg", banner(theme))
         write(ASSETS / f"workshop-{theme}.svg", workshop(theme))
 
         chips = {

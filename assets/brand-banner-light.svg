@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="264" viewBox="0 0 1200 264" role="img"
+     aria-label="KRIVEN — automation, innovation, intelligence. Neeraj Kumar Neelamegam, founder, Düsseldorf.">
+  <defs><linearGradient id="grad-sv" gradientUnits="userSpaceOnUse" x1="0" y1="3" x2="0" y2="21">
+  <stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#c8d2e1"/>
+</linearGradient><linearGradient id="grad-cy" gradientUnits="userSpaceOnUse" x1="2" y1="21" x2="21" y2="2">
+  <stop offset="0" stop-color="#ffffff"/><stop offset="0.55" stop-color="#8fd8ff"/><stop offset="1" stop-color="#00c6ff"/>
+</linearGradient><linearGradient id="grad-dp" gradientUnits="userSpaceOnUse" x1="9" y1="11" x2="19" y2="21">
+  <stop offset="0" stop-color="#00c6ff"/><stop offset="1" stop-color="#0063e6"/>
+</linearGradient><radialGradient id="grad-gl" gradientUnits="userSpaceOnUse" cx="16.6" cy="4.6" r="2.9">
+  <stop offset="0" stop-color="#e9fcff" stop-opacity="0.95"/>
+  <stop offset="0.45" stop-color="#00c6ff" stop-opacity="0.55"/>
+  <stop offset="1" stop-color="#00c6ff" stop-opacity="0"/>
+</radialGradient><linearGradient id="tile" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#16233c"/><stop offset="1" stop-color="#05070f"/></linearGradient></defs>
+  <defs>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#d1d9e0" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="264" fill="#ffffff"/>
+  <rect width="1200" height="264" fill="url(#grid)" opacity="0.45"/>
+  <rect x="0.5" y="0.5" width="1199" height="263" fill="none" stroke="#d1d9e0"/>
+
+  <rect x="56.4" y="55.4" width="107.2" height="107.2" rx="23.8" fill="url(#tile)" stroke="#0a9bff" stroke-opacity="0.5"/><g transform="translate(66.8 65.8) scale(3.600)">
+<ellipse cx="12" cy="12" rx="10.3" ry="4.2" transform="rotate(-28 12 12)"
+         fill="none" stroke="url(#grad-cy)" stroke-width="0.78"/>
+<g stroke="#0b1424" stroke-width="5.80" stroke-linecap="butt" fill="none"><path d="M7.4 3.2v17.6"/><path d="M17.9 3.2 9.4 12"/><path d="M9.4 12 17.9 20.8"/></g>
+<g stroke-width="3.2" stroke-linecap="butt" stroke-linejoin="miter" fill="none">
+  <path d="M7.4 3.2v17.6" stroke="url(#grad-sv)"/>
+  <path d="M17.9 3.2 9.4 12" stroke="url(#grad-cy)"/>
+  <path d="M9.4 12 17.9 20.8" stroke="url(#grad-dp)"/>
+</g>
+<circle cx="20.05" cy="6.45" r="2.4" fill="url(#grad-gl)"/>
+<circle cx="20.05" cy="6.45" r="0.78" fill="#e9fcff"/>
+</g>
+
+  <g transform="translate(204 78) scale(0.6200)" stroke="#0b1220" stroke-width="23.0" stroke-linecap="butt" stroke-linejoin="miter" fill="none"><path d="M11.5 0v100"/><path d="M95.0 0L23.0 50L95.0 100"/><path d="M132.5 0v100"/><path d="M121.0 0h38a28 28 0 0 1 28 28v14a28 28 0 0 1-28 28h-38"/><path d="M164.0 70L204.0 100"/><path d="M241.5 0v100"/><path d="M279.0 0L324.0 100L369.0 0"/><g fill="#0a9bff" stroke="none"><rect x="395.0" y="0" width="7" height="100"/><rect x="395.0" y="0" width="53" height="23"/><rect x="395.0" y="38.5" width="41" height="23"/><rect x="395.0" y="77" width="53" height="23"/></g><path d="M477.5 100V0L542.5 100V0"/></g>
+  <text x="204" y="170" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.60" textLength="343.5" lengthAdjust="spacing" letter-spacing="0.76"><tspan fill="#59636e">AUTOMATION</tspan><tspan dx="10.71" fill="#0a9bff">•</tspan><tspan dx="10.71" fill="#59636e">INNOVATION</tspan><tspan dx="10.71" fill="#0a9bff">•</tspan><tspan dx="10.71" fill="#59636e">INTELLIGENCE</tspan></text>
+
+  <rect x="204" y="192" width="343.5" height="1" fill="#59636e" opacity="0.35"/>
+  <text x="204" y="214" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="12.5" fill="#59636e">
+    Neeraj Kumar Neelamegam <tspan fill="#59636e" opacity="0.7">· founder · Düsseldorf</tspan>
+  </text>
+
+  <g transform="translate(936 61)">
+    <rect x="0" y="0" width="200" height="96" rx="12" fill="#f6f8fa" stroke="#d1d9e0"/>
+    <text x="18" y="26" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#59636e" letter-spacing="1.4">WORKSHOP</text>
+    <text x="182" y="26" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#3fb950" letter-spacing="1.4">ONLINE</text>
+    <circle cx="24" cy="48" r="5" fill="#3fb950"></circle>
+    <circle cx="48" cy="48" r="5" fill="#00c6ff"><animate attributeName="opacity" values="1;0.25;1" dur="2.6s" repeatCount="indefinite"/></circle>
+    <circle cx="72" cy="48" r="5" fill="#31527a"></circle>
+    <text x="18" y="78" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#59636e" letter-spacing="0.8">one human · many .exes</text>
+  </g>
+</svg>

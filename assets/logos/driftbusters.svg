@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" role="img" aria-label="D">
   <defs>
     <linearGradient id="g-driftbusters" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#8b5cf6"/><stop offset="1" stop-color="#4c1d95"/>
+      <stop offset="0" stop-color="#6366f1"/><stop offset="1" stop-color="#1b1b4b"/>
     </linearGradient>
   </defs>
   <rect width="24" height="24" rx="6" fill="url(#g-driftbusters)"/>
