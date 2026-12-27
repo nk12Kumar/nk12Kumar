@@ -1,55 +1,113 @@
-# Neeraj Kumar Neelamegam
+<p align="center">
+  <a href="https://github.com/nk12Kumar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" alt="Neeraj Kumar Neelamegam, founder of Bolt &amp; Bean — desktop software for factory floors, music rooms and messy desks" width="100%"></picture></a>
+</p>
 
-**Elektro- und Informationstechnik · Mechatronik — Hochschule Düsseldorf**
+<p align="center">
+  <a href="https://www.linkedin.com/in/neeraj-kumar-neelamegam-314521428"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/linkedin-dark.svg"><img src="assets/links/linkedin-light.svg" alt="LinkedIn" height="40"></picture></a>
+  <a href="https://nk12kumar.github.io/factooooo-preview/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/factooooo-dark.svg"><img src="assets/links/factooooo-light.svg" alt="Factooooo — downloads" height="40"></picture></a>
+  <a href="mailto:nkneeraj12@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/mail-dark.svg"><img src="assets/links/mail-light.svg" alt="nkneeraj12@gmail.com" height="40"></picture></a>
+</p>
 
-I build small, dependable desktop software for the places where paper, spreadsheets and
-half-remembered knowledge still run the show: a maintenance system for a factory floor, a
-test bench for worn-out controllers, a Linux desktop you can run in a window, and apps for
-people who teach and learn music.
+I'm Neeraj, founder of **Bolt &amp; Bean**, a one-person software studio in Düsseldorf. I build desktop software for the places where paper lists, spreadsheets and half-remembered knowledge still run the show: the maintenance board on a factory floor, a box of drifting controllers on a shop bench, a veena teacher's stack of lesson notebooks, a second Linux desktop that has to fit in one window.
 
-Windows first, offline first, one click to open. Every project below ends as something a
-non-technical person can run — a portable `.exe` or a page they can open in a browser.
+Windows first, offline first, one double-click to open. Every project below ends as something a non-technical person can actually run.
+
+<sub>The bean is the coffee. The bolt is the electricity. Both get consumed in quantity.</sub>
+
+## Open source
 
 <table>
   <tr>
-    <td width="50%"><img src="assets/tile-factooooo.png" alt="Factooooo — dashboard with work orders"><br><sub><b>Factooooo</b> — a factory floor's maintenance on one PC</sub></td>
-    <td width="50%"><img src="assets/tile-cachyos.png" alt="CachyOS Switch — the CachyOS desktop running in a window on Windows"><br><sub><b>CachyOS Switch</b> — a whole Linux desktop, one window</sub></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="assets/tile-driftbusters.png" alt="Driftbusters — controller diagnostics dashboard"><br><sub><b>Driftbusters</b> — is the stick drifting, or is it the game?</sub></td>
-    <td width="50%"><img src="assets/tile-yazh.png" alt="Yazh — veena studio dashboard"><br><sub><b>Yazh</b> — students, lessons and fees for a veena teacher</sub></td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/nk12Kumar/factooooo"><img src="assets/projects/factooooo.webp" width="100%" alt="Factooooo dashboard: 24 planned maintenance jobs, 10 completed, 4 overdue"></a>
+      <h3><img src="assets/logos/factooooo.svg" width="26" height="26" align="absmiddle" alt="">&nbsp; <a href="https://github.com/nk12Kumar/factooooo">Factooooo</a></h3>
+      <p>Maintenance management for a small factory: work orders, machine history, a calendar, spare parts and signed-off PDF reports. One Windows computer, one SQLite file, no server and no account. A demo plant ships with it, so you can click around before trusting it with a real one.</p>
+      <p><sub><b>TypeScript</b>, Electron, React, SQLite · Windows 10 and 11 · source-available, all rights reserved · <a href="https://nk12kumar.github.io/factooooo-preview/">Download</a></sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/nk12Kumar/driftbusters"><img src="assets/projects/driftbusters.webp" width="100%" alt="Driftbusters: stick drift and trigger travel readout for a controller"></a>
+      <h3><img src="assets/logos/driftbusters.svg" width="26" height="26" align="absmiddle" alt="">&nbsp; <a href="https://github.com/nk12Kumar/driftbusters">Driftbusters</a></h3>
+      <p>A bench test for Xbox and PlayStation controllers: stick drift, trigger travel, deadzones, and a printable report for the shop. Answers the only question that matters at 11pm — is the stick drifting, or is it the game?</p>
+      <p><sub><b>Rust</b>, Tauri, React · Windows 10 and 11 · reads the raw HID, no drivers</sub></p>
+    </td>
   </tr>
 </table>
 
-## Selected work
+Also in the open: **[Enna Ragam?](https://github.com/nk12Kumar/enna-ragam)** — Carnatic raga recognition with 990 ragas and 2,400 compositions to browse — and **[dual-boot-share](https://github.com/nk12Kumar/dual-boot-share-public)**, one folder Windows and Linux can both write to without eating each other's files.
 
-| Project | What it does | Built with |
-| --- | --- | --- |
-| **[Factooooo](https://github.com/nk12Kumar/factooooo)** · [preview & download](https://nk12kumar.github.io/factooooo-preview/) | Maintenance management for a small factory: work orders, machine history, calendar, spare parts and PDF reports — one Windows computer, no server, no account. | Electron · React · TypeScript · SQLite |
-| **ETRAXX Vehicle Dynamics Lab** *(private)* | Vehicle dynamics tooling built for a Formula Student team — private at the team's request. | Python · NumPy · SciPy · PySide6 |
-| **[Driftbusters](https://github.com/nk12Kumar/driftbusters)** | Bench test for Xbox and PlayStation controllers: stick drift, trigger travel, deadzones, and a report you can hand to a shop. | Tauri · Rust · React |
-| **[Enna Ragam?](https://github.com/nk12Kumar/enna-ragam)** · [browse the library](https://nk12kumar.github.io/enna-ragam-preview/) | Hears a song through the microphone and names the Carnatic raga, with a reference library of 990 ragas, 37 talas and 2,400 compositions. | Express · React · SQLite |
-| **[Yazh](https://nk12kumar.github.io/yazh-releases/)** | A calm studio app for veena teachers: students, lessons, fees and practice notes, with the paperwork already done. | Electron · React · SQLite |
-| **[CachyOS Switch](https://nk12kumar.github.io/cachyos-switch-releases/)** | Runs a full CachyOS Linux desktop as a window on Windows, or reboots straight into it. | Tauri · Rust · WSL |
-| **[KisuKisu](https://github.com/nk12Kumar/kisukisu-project)** | Design and security model for a small end-to-end encrypted messenger. | Matrix · Tauri · Rust |
+## Things you can download
 
-## How I work
+<table>
+  <tr>
+    <td width="64" align="center"><img src="assets/logos/factooooo.svg" width="36" height="36" alt=""></td>
+    <td><b><a href="https://nk12kumar.github.io/factooooo-preview/">Factooooo</a></b><br>A factory's maintenance on one PC: work orders, machine history, calendar, PDF reports. Portable <code>.exe</code>, double-click, done.</td>
+  </tr>
+  <tr>
+    <td width="64" align="center"><img src="assets/logos/yazh.svg" width="36" height="36" alt=""></td>
+    <td><b><a href="https://nk12kumar.github.io/yazh-releases/">Yazh</a></b><br>A calm studio app for veena teachers: students, lessons, fees and practice notes, with the monthly paperwork already filled in.</td>
+  </tr>
+  <tr>
+    <td width="64" align="center"><img src="assets/logos/enna-ragam.svg" width="36" height="36" alt=""></td>
+    <td><b><a href="https://nk12kumar.github.io/enna-ragam-preview/">Enna Ragam?</a></b><br>Listens through the microphone and names the Carnatic raga — 990 ragas, 37 talas and 2,400 compositions to browse.</td>
+  </tr>
+  <tr>
+    <td width="64" align="center"><img src="assets/logos/cachyos.svg" width="36" height="36" alt=""></td>
+    <td><b><a href="https://nk12kumar.github.io/cachyos-switch-releases/">CachyOS Switch</a></b><br>A full CachyOS Linux desktop as a window on Windows, or a straight reboot into it. No USB stick, no repartitioning, no panic.</td>
+  </tr>
+  <tr>
+    <td width="64" align="center"><img src="assets/logos/lilt.svg" width="36" height="36" alt=""></td>
+    <td><b><a href="https://github.com/nk12Kumar/lilt-releases">Lilt</a></b><br>A floating lyrics widget: always on top, lyrics fetched and translated, half-transparent so it never wins a fight with your player.</td>
+  </tr>
+  <tr>
+    <td width="64" align="center"><img src="assets/logos/kisukisu.svg" width="36" height="36" alt=""></td>
+    <td><b><a href="https://github.com/nk12Kumar/kisukisu-project">KisuKisu</a></b><br>A small end-to-end encrypted messenger for a group of friends who would rather not be the product. Design and security model are public; the code stays private.</td>
+  </tr>
+</table>
 
-- **Finished, not demonstrated.** A release means a portable build someone can double-click and a
-  README that explains it in plain language.
-- **Numbers I can defend.** Every release runs the test suite and a self-test against a throwaway
-  database, so a green build means the real application worked — not just that it compiled.
-- **Boring on purpose.** Offline by default, data in a local SQLite file next to the app, no
-  telemetry, no account, no cloud dependency.
+## The workshop
 
-## Toolbox
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/workshop-dark.svg"><img src="assets/workshop-light.svg" alt="Workshop status: build green, tests green, coffee ongoing" width="620"></picture>
 
-`TypeScript` · `React` · `Electron` · `Tauri` · `Rust` · `Python` · `NumPy / SciPy` · `SQLite` ·
-`PowerShell` · `Windows packaging` · `GitHub Actions`
+- **Finished, not demonstrated.** A release means a portable build someone can double-click, and a README that explains it without a computer science degree.
+- **Numbers I can defend.** Every release runs the test suite plus a self-test against a throwaway database, so a green build means the real application worked — not that it compiled.
+- **Boring on purpose.** Offline by default, data in a local SQLite file next to the app, no telemetry, no account, no cloud to be locked out of.
 
-## Currently
+<details>
+<summary><b>Why "Bolt &amp; Bean"?</b></summary>
 
-Studying **Elektro- und Informationstechnik (Mechatronik)** at Hochschule Düsseldorf and looking
-for a **Werkstudent** position where maintenance data, automation and honest tooling matter.
+<br>
 
-[LinkedIn](https://www.linkedin.com/in/neeraj-kumar-neelamegam-314521428) · nkneeraj12@gmail.com
+Because everything here is a bit of mechanical patience (the bolt) and a very long evening (the bean). The studio is one person, so the logo also had to survive being 26 pixels tall — a cup is easier to draw than a boardroom.
+
+<!-- If you are reading the source: the good filter coffee is in the third drawer, behind the warranty cards. -->
+
+</details>
+
+## Stack
+
+TypeScript first, but the tool has to fit the job — sometimes that is a 12 MB Rust binary, sometimes Python and a CSV.
+
+<table>
+  <tr>
+    <td width="170"><b>Languages</b></td>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/languages-dark.svg"><img src="assets/tech/languages-light.svg" alt="TypeScript, Python, Rust, SQL, C++, Bash"></picture></td>
+  </tr>
+  <tr>
+    <td><b>Interface</b></td>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/frontend-dark.svg"><img src="assets/tech/frontend-light.svg" alt="React, Vite, Tailwind, Svelte"></picture></td>
+  </tr>
+  <tr>
+    <td><b>Desktop and systems</b></td>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/desktop-dark.svg"><img src="assets/tech/desktop-light.svg" alt="Electron, Tauri, PySide6, WSL, PowerShell"></picture></td>
+  </tr>
+  <tr>
+    <td><b>Plumbing</b></td>
+    <td><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tech/plumbing-dark.svg"><img src="assets/tech/plumbing-light.svg" alt="Node.js, Express, SQLite, GitHub Actions, Git"></picture></td>
+  </tr>
+</table>
+
+## Work with me
+
+I'm studying **Elektro- und Informationstechnik (Mechatronik)** at Hochschule Düsseldorf and looking for a **Werkstudent** position where maintenance data, automation and honest tooling matter. If you have a workshop, a factory floor or a spreadsheet everybody secretly hates, I'd like to hear about it.
+
+**[LinkedIn](https://www.linkedin.com/in/neeraj-kumar-neelamegam-314521428)** · **[nkneeraj12@gmail.com](mailto:nkneeraj12@gmail.com)** · Düsseldorf, Germany
