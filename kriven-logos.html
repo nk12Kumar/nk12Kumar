@@ -1,0 +1,170 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; }
+  body {
+    font-family: var(--font-body, -apple-system, "Segoe UI", system-ui, sans-serif);
+    color: var(--foreground, #e6edf3);
+    margin: 0; padding: 2px 6px 20px; width: 640px;
+  }
+  .head { margin-bottom: 14px; }
+  .head h1 { font-size: 17px; margin: 0 0 3px; letter-spacing: -0.2px; }
+  .head span { font-size: 12.5px; color: var(--muted-foreground, #8b949e); }
+
+  .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+  .opt {
+    padding: 10px 8px 9px; border: 1px solid var(--border, #30363d); border-radius: 13px;
+    background: var(--card, rgba(255,255,255,0.02)); cursor: pointer; text-align: center;
+    transition: transform .12s ease, border-color .12s ease;
+  }
+  .opt:hover { transform: translateY(-2px); border-color: #ff6b2c; }
+  .tile {
+    width: 68px; height: 68px; border-radius: 18px; margin: 0 auto 8px;
+    display: grid; place-items: center;
+    background: linear-gradient(135deg, #243244, #080b10);
+    border: 1px solid rgba(255,107,44,.45);
+    box-shadow: 0 2px 10px rgba(0,0,0,.25);
+  }
+  .tile.light-tile { background: #f8fafc; border-color: #cbd5e1; }
+  .name { font-size: 12px; font-weight: 700; letter-spacing: .5px; }
+  .why { font-size: 10.5px; line-height: 1.35; color: var(--muted-foreground, #8b949e); margin-top: 3px; min-height: 28px; }
+  .tiny { display: flex; align-items: center; justify-content: center; gap: 5px; margin-top: 6px; font-size: 9px; color: var(--muted-foreground, #8b949e); }
+  .tiny .chip { width: 20px; height: 20px; border-radius: 6px; display: grid; place-items: center; background: linear-gradient(135deg,#243244,#080b10); border: 1px solid rgba(255,107,44,.35); }
+  .letter { position: absolute; }
+  .foot { font-size: 11.5px; line-height: 1.5; color: var(--muted-foreground, #8b949e); margin-top: 12px; }
+</style>
+</head>
+<body>
+<div class="head">
+  <h1>KRIVEN — eight logo directions</h1>
+  <span>click one · each shows at 68px and again at 20px, which is how it will look in a repo list</span>
+</div>
+
+<div class="grid">
+
+  <!-- A solid K -->
+  <div class="opt" data-hermes-send="Use logo A (solid K) for KRIVEN — recut the assets.">
+    <div class="tile">
+      <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#f8fafc" stroke-width="2.6" stroke-linecap="square" stroke-linejoin="miter">
+        <path d="M7.8 4.6v14.8"/><path d="M17.8 4.6 9.7 12l8.1 7.4"/>
+      </svg>
+    </div>
+    <div class="name">A · SOLID</div>
+    <div class="why">A plain machined K. Nothing to argue with.</div>
+    <div class="tiny"><span class="chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#f8fafc" stroke-width="3" stroke-linecap="square"><path d="M7.8 4.6v14.8"/><path d="M17.8 4.6 9.7 12l8.1 7.4"/></svg></span>20px</div>
+  </div>
+
+  <!-- B rift K -->
+  <div class="opt" data-hermes-send="Use logo B (rift K) for KRIVEN — recut the assets.">
+    <div class="tile">
+      <svg width="44" height="44" viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="square" stroke-linejoin="miter">
+        <path d="M7.6 4.4v5.4M7.6 14.2v5.4" stroke="#f8fafc"/>
+        <path d="M17.6 4.4 9.2 12" stroke="#f8fafc"/>
+        <path d="M9.2 12 17.6 19.6" stroke="#ff6b2c"/>
+      </svg>
+    </div>
+    <div class="name">B · RIFT</div>
+    <div class="why">Stem cut in two, one leg orange. The current one.</div>
+    <div class="tiny"><span class="chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke-width="3.2" stroke-linecap="square"><path d="M7.6 4.4v5.4M7.6 14.2v5.4" stroke="#f8fafc"/><path d="M17.6 4.4 9.2 12" stroke="#f8fafc"/><path d="M9.2 12 17.6 19.6" stroke="#ff6b2c"/></svg></span>20px</div>
+  </div>
+
+  <!-- C hex K -->
+  <div class="opt" data-hermes-send="Use logo C (hex K) for KRIVEN — recut the assets.">
+    <div class="tile">
+      <svg width="46" height="46" viewBox="0 0 24 24" fill="none">
+        <path d="M12 2.8 20 7.4v9.2L12 21.2 4 16.6V7.4z" stroke="#f8fafc" stroke-width="1.5" opacity=".55"/>
+        <g stroke="#f8fafc" stroke-width="2" stroke-linecap="square">
+          <path d="M9.6 7.8v8.4"/><path d="M15.4 7.8 10.6 12l4.8 4.2"/>
+        </g>
+      </svg>
+    </div>
+    <div class="name">C · HEX</div>
+    <div class="why">K inside a hex nut. Hardware, without the cliché.</div>
+    <div class="tiny"><span class="chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M12 3.4 19.2 7.6v8.8L12 20.6 4.8 16.4V7.6z" stroke="#f8fafc" stroke-width="1.7" opacity=".7"/><path d="M10 8.2v7.6M15 8.2 11 12l4 3.8" stroke="#f8fafc" stroke-width="2.4"/></svg></span>20px</div>
+  </div>
+
+  <!-- D node K -->
+  <div class="opt" data-hermes-send="Use logo D (node K) for KRIVEN — recut the assets.">
+    <div class="tile">
+      <svg width="44" height="44" viewBox="0 0 24 24" fill="none">
+        <g stroke="#f8fafc" stroke-width="2.5" stroke-linecap="square">
+          <path d="M7.8 4.6v14.8"/><path d="M17.4 4.6 9.7 12l7.7 7"/>
+        </g>
+        <rect x="16.2" y="16.2" width="3.4" height="3.4" fill="#ff6b2c"/>
+      </svg>
+    </div>
+    <div class="name">D · NODE</div>
+    <div class="why">Solid K, one orange solder pad at the leg end.</div>
+    <div class="tiny"><span class="chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M7.8 4.6v14.8M17.4 4.6 9.7 12l7.7 7" stroke="#f8fafc" stroke-width="3" stroke-linecap="square"/><rect x="15.6" y="15.6" width="4" height="4" fill="#ff6b2c"/></svg></span>20px</div>
+  </div>
+
+  <!-- E blade K -->
+  <div class="opt" data-hermes-send="Use logo E (blade K) for KRIVEN — recut the assets.">
+    <div class="tile">
+      <svg width="44" height="44" viewBox="0 0 24 24">
+        <rect x="5.4" y="4" width="2.8" height="16" fill="#f8fafc"/>
+        <path d="M9.4 12 18 4.2v3.3L13.2 12z" fill="#f8fafc"/>
+        <path d="M9.4 12 18 19.8v-3.3L13.2 12z" fill="#ff6b2c"/>
+      </svg>
+    </div>
+    <div class="name">E · BLADE</div>
+    <div class="why">Tapered arms like a knife. Sharpest of the eight.</div>
+    <div class="tiny"><span class="chip"><svg width="14" height="14" viewBox="0 0 24 24"><rect x="4.6" y="3.4" width="3.6" height="17.2" fill="#f8fafc"/><path d="M9 12 18.4 3.6v4L13.6 12z" fill="#f8fafc"/><path d="M9 12 18.4 20.4v-4L13.6 12z" fill="#ff6b2c"/></svg></span>20px</div>
+  </div>
+
+  <!-- F negative K -->
+  <div class="opt" data-hermes-send="Use logo F (negative K) for KRIVEN — recut the assets.">
+    <div class="tile light-tile">
+      <svg width="44" height="44" viewBox="0 0 24 24">
+        <rect width="24" height="24" rx="6" fill="#f8fafc"/>
+        <g stroke="#0b1220" stroke-width="2.5" stroke-linecap="square" fill="none">
+          <path d="M8 5.2v13.6"/><path d="M16.8 5.2 9.6 12l7.2 6.8"/>
+        </g>
+        <rect x="3.2" y="19.4" width="5" height="1.6" fill="#ff6b2c"/>
+      </svg>
+    </div>
+    <div class="name">F · INK</div>
+    <div class="why">Light tile, dark K, orange rule. Prints well on paper.</div>
+    <div class="tiny"><span class="chip" style="background:#f8fafc"><svg width="14" height="14" viewBox="0 0 24 24"><rect width="24" height="24" rx="5" fill="#f8fafc"/><path d="M8 5.2v13.6M16.8 5.2 9.6 12l7.2 6.8" stroke="#0b1220" stroke-width="2.8" stroke-linecap="square" fill="none"/></svg></span>20px</div>
+  </div>
+
+  <!-- G seal K -->
+  <div class="opt" data-hermes-send="Use logo G (seal K) for KRIVEN — recut the assets.">
+    <div class="tile">
+      <svg width="46" height="46" viewBox="0 0 24 24" fill="none">
+        <circle cx="12" cy="12" r="9.2" stroke="#f8fafc" stroke-width="1.4" opacity=".5"/>
+        <circle cx="12" cy="12" r="7" stroke="#ff6b2c" stroke-width="1.1" opacity=".8" stroke-dasharray="1.6 1.4"/>
+        <g stroke="#f8fafc" stroke-width="2" stroke-linecap="square">
+          <path d="M9.4 8.2v7.6"/><path d="M15 8.2 10.4 12l4.6 3.8"/>
+        </g>
+      </svg>
+    </div>
+    <div class="name">G · SEAL</div>
+    <div class="why">Nameplate ring around the K. Reads as a maker's stamp.</div>
+    <div class="tiny"><span class="chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9.4" stroke="#f8fafc" stroke-width="1.6" opacity=".6"/><path d="M9.6 8.4v7.2M15 8.4 10.6 12l4.4 3.6" stroke="#f8fafc" stroke-width="2.6"/></svg></span>20px</div>
+  </div>
+
+  <!-- H bench K -->
+  <div class="opt" data-hermes-send="Use logo H (bench K) for KRIVEN — recut the assets.">
+    <div class="tile">
+      <svg width="44" height="44" viewBox="0 0 24 24" fill="none">
+        <g stroke="#f8fafc" stroke-width="2.4" stroke-linecap="square">
+          <path d="M8.2 3.8v13.4"/><path d="M17.4 3.8 9.9 10.6l7.5 6.6"/>
+        </g>
+        <path d="M5.4 20.2h13.2" stroke="#ff6b2c" stroke-width="2.2" stroke-linecap="square"/>
+      </svg>
+    </div>
+    <div class="name">H · BENCH</div>
+    <div class="why">K standing on an orange rule — a machine plate.</div>
+    <div class="tiny"><span class="chip"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M8.4 4v13.2M17.4 4 10 10.6l7.4 6.6" stroke="#f8fafc" stroke-width="3" stroke-linecap="square"/><path d="M5.6 20h12.8" stroke="#ff6b2c" stroke-width="2.6"/></svg></span>20px</div>
+  </div>
+
+</div>
+
+<div class="foot">
+  All eight are the same weight and grid, so they can be swapped without redrawing the banner. <b>A</b> and <b>D</b> are the safest at tiny sizes; <b>E</b> and <b>H</b> carry the most attitude; <b>F</b> is the one to use on invoices, slides and anything printed.
+</div>
+</body>
+</html>
