@@ -268,9 +268,40 @@ def banner(theme: str) -> str:
 """
 
 
+def avatar(size: int = 1024) -> str:
+    """For GitHub's profile picture, which is cropped to a circle: full-bleed
+    navy, a thin blue ring, and the mark pulled in so nothing important gets
+    cut by the crop."""
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{size}" height="{size}" viewBox="0 0 24 24" role="img" aria-label="KRIVEN">
+  {defs()}
+  <rect width="24" height="24" fill="#070c16"/>
+  <circle cx="12" cy="12" r="11.5" fill="url(#tile)"/>
+  <circle cx="12" cy="12" r="11.35" fill="none" stroke="{BLUE}" stroke-width="0.5" stroke-opacity="0.75"/>
+  <g transform="translate(12 12) scale(0.86) translate(-12 -12)">{mark('#0b1424', halo=2.2)}</g>
+</svg>
+"""
+
+
+def avatar_simple(size: int = 512) -> str:
+    """Avatar for the sizes GitHub actually shows in lists: no orbit, heavier K."""
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{size}" height="{size}" viewBox="0 0 24 24" role="img" aria-label="KRIVEN">
+  {defs()}
+  <rect width="24" height="24" fill="#070c16"/>
+  <circle cx="12" cy="12" r="11.5" fill="url(#tile)"/>
+  <circle cx="12" cy="12" r="11.3" fill="none" stroke="{BLUE}" stroke-width="0.6" stroke-opacity="0.8"/>
+  <g stroke="#ffffff" stroke-width="3.4" stroke-linecap="butt" stroke-linejoin="miter" fill="none"
+     transform="translate(12 12) scale(0.92) translate(-12 -12)">
+    <path d="M7.6 3.4v17.2"/><path d="M17.6 3.4 10 12l7.6 8.6"/>
+  </g>
+</svg>
+"""
+
+
 def main() -> None:
     for name, body in (
         ("kriven-icon.svg", icon(512)),
+        ("avatar.svg", avatar(512)),
+        ("avatar-simple.svg", avatar_simple(512)),
         ("kriven-icon-small.svg", icon_small(64)),
         ("kriven-lockup-dark.svg", lockup("dark")),
         ("kriven-lockup-light.svg", lockup("light")),
