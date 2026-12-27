@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://github.com/nk12Kumar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" alt="Neeraj Kumar Neelamegam, founder of KRIVEN — desktop software for factory floors, music rooms and messy desks" width="100%"></picture></a>
+  <a href="https://github.com/nk12Kumar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/kriven-banner-dark.svg"><img src="assets/kriven-banner-light.svg" alt="Neeraj Kumar Neelamegam, founder of KRIVEN — desktop software for factory floors, music rooms and messy desks" width="100%"></picture></a>
 </p>
 
 <p align="center">

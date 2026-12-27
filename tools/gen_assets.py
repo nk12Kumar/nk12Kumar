@@ -247,7 +247,7 @@ def workshop(theme: str) -> str:
 
 def main() -> None:
     for theme in ("dark", "light"):
-        write(ASSETS / f"banner-{theme}.svg", banner(theme))
+        write(ASSETS / f"kriven-banner-{theme}.svg", banner(theme))
         write(ASSETS / f"workshop-{theme}.svg", workshop(theme))
 
         chips = {
