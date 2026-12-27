@@ -13,7 +13,7 @@ from PIL import Image, ImageDraw, ImageFilter
 ROOT = Path(__file__).resolve().parent.parent
 ASSETS = ROOT / "assets"
 
-W, H = 1600, 520
+W, H = 1600, 420
 RADIUS, BORDER = 20, "#1b2740"
 
 
@@ -70,9 +70,9 @@ def main() -> None:
         gd.line([(0, y), (W, y)], fill=(255, 255, 255, 7))
     canvas.alpha_composite(grid)
 
-    card(canvas, ASSETS / "projects" / "factooooo.webp", (70, 130, 400, 250))
-    card(canvas, ASSETS / "projects" / "yazh.webp", (1130, 130, 400, 250))
-    card(canvas, ASSETS / "projects" / "cachyos.webp", (520, 60, 560, 350), radius=24)
+    card(canvas, ASSETS / "projects" / "factooooo.webp", (20, 96, 440, 248))
+    card(canvas, ASSETS / "projects" / "yazh.webp", (1140, 96, 440, 248))
+    card(canvas, ASSETS / "projects" / "cachyos.webp", (480, 30, 640, 360), radius=24)
 
     out = ASSETS / "hero.png"
     canvas.save(out, "PNG", optimize=True)
