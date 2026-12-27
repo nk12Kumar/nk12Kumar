@@ -1,0 +1,135 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; }
+  body {
+    font-family: var(--font-body, -apple-system, "Segoe UI", system-ui, sans-serif);
+    color: var(--foreground, #e6edf3);
+    margin: 0; padding: 2px 6px 20px; width: 660px;
+  }
+  .head { margin-bottom: 14px; }
+  .head h1 { font-size: 17px; margin: 0 0 3px; letter-spacing: -0.2px; }
+  .head span { font-size: 12.5px; color: var(--muted-foreground, #8b949e); }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+  .opt {
+    padding: 12px 10px 10px; border: 1px solid var(--border, #30363d); border-radius: 14px;
+    background: var(--card, rgba(255,255,255,0.02)); cursor: pointer; text-align: center;
+    transition: transform .12s ease, border-color .12s ease;
+  }
+  .opt:hover { transform: translateY(-2px); border-color: #ff6b2c; }
+  .tile {
+    width: 76px; height: 76px; border-radius: 20px; margin: 0 auto 9px; display: grid; place-items: center;
+    background: linear-gradient(135deg, #243244, #080b10);
+    border: 1px solid rgba(255,107,44,.45);
+    box-shadow: 0 2px 10px rgba(0,0,0,.25);
+  }
+  .name { font-size: 12.5px; font-weight: 700; letter-spacing: .5px; }
+  .why { font-size: 10.8px; line-height: 1.4; color: var(--muted-foreground, #8b949e); margin-top: 3px; min-height: 44px; }
+  .tiny { display: flex; align-items: center; justify-content: center; gap: 5px; margin-top: 7px; font-size: 9px; color: var(--muted-foreground, #8b949e); }
+  .tiny .chip { width: 20px; height: 20px; border-radius: 6px; display: grid; place-items: center; background: linear-gradient(135deg,#243244,#080b10); border: 1px solid rgba(255,107,44,.35); }
+  .foot { font-size: 11.5px; line-height: 1.55; color: var(--muted-foreground, #8b949e); margin-top: 12px; }
+</style>
+</head>
+<body>
+<div class="head">
+  <h1>KRIVEN — six marks, no letter</h1>
+  <span>the four generic ones are gone · each shown at 76px and at 20px, where it has to survive</span>
+</div>
+
+<div class="grid">
+
+  <!-- 1 tally -->
+  <div class="opt" data-hermes-send="Use the TALLY mark for KRIVEN — recut the assets.">
+    <div class="tile">
+      <svg width="50" height="50" viewBox="0 0 24 24" fill="none" stroke-linecap="round">
+        <g stroke="#f8fafc" stroke-width="2">
+          <path d="M5.6 6.6v10.8"/><path d="M9.5 6.6v10.8"/><path d="M13.4 6.6v10.8"/><path d="M17.3 6.6v10.8"/>
+        </g>
+        <path d="M3.9 16.3 19 5.4" stroke="#ff6b2c" stroke-width="2.3"/>
+      </svg>
+    </div>
+    <div class="name">1 · TALLY</div>
+    <div class="why">Four strokes and the fifth across them — the way a workshop counts jobs finished. Nobody else's mark.</div>
+    <div class="tiny"><span class="chip"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke-linecap="round"><g stroke="#f8fafc" stroke-width="3.4"><path d="M6.4 6.6v10.8"/><path d="M12 6.6v10.8"/><path d="M17.6 6.6v10.8"/></g><path d="M4.4 16.4 19.6 5.2" stroke="#ff6b2c" stroke-width="3.4"/></svg></span>20px</div>
+  </div>
+
+  <!-- 2 slab -->
+  <div class="opt" data-hermes-send="Use the SLAB mark for KRIVEN — recut the assets.">
+    <div class="tile">
+      <svg width="50" height="50" viewBox="0 0 24 24">
+        <path d="M12 2.6 20 6.6 12 10.6 4 6.6z" fill="#ff6b2c"/>
+        <path d="M12 8.4 20 12.4 12 16.4 4 12.4z" fill="#f8fafc"/>
+        <path d="M12 14.2 20 18.2 12 22.2 4 18.2z" fill="#f8fafc" opacity=".5"/>
+      </svg>
+    </div>
+    <div class="name">2 · SLAB</div>
+    <div class="why">Three machined plates stacked in space. Holds its shape at any size, and reads as hardware, not software.</div>
+    <div class="tiny"><span class="chip"><svg width="15" height="15" viewBox="0 0 24 24"><path d="M12 3 19.4 6.8 12 10.6 4.6 6.8z" fill="#ff6b2c"/><path d="M12 9 19.4 12.8 12 16.6 4.6 12.8z" fill="#f8fafc"/></svg></span>20px</div>
+  </div>
+
+  <!-- 3 punch -->
+  <div class="opt" data-hermes-send="Use the PUNCH mark for KRIVEN — recut the assets.">
+    <div class="tile">
+      <svg width="50" height="50" viewBox="0 0 24 24">
+        <path d="M7 2.8h10a4.2 4.2 0 0 1 4.2 4.2v10a4.2 4.2 0 0 1-4.2 4.2H7A4.2 4.2 0 0 1 2.8 17V7A4.2 4.2 0 0 1 7 2.8z" fill="#f8fafc"/>
+        <circle cx="12" cy="12" r="5.1" fill="#0b1220"/>
+        <circle cx="12" cy="12" r="2.4" fill="#ff6b2c"/>
+      </svg>
+    </div>
+    <div class="name">3 · PUNCH</div>
+    <div class="why">A plate with a hole punched through it and an orange core. Negative space, so it looks expensive at any size.</div>
+    <div class="tiny"><span class="chip"><svg width="15" height="15" viewBox="0 0 24 24"><rect x="2.8" y="2.8" width="18.4" height="18.4" rx="4.4" fill="#f8fafc"/><circle cx="12" cy="12" r="5.4" fill="#0b1220"/><circle cx="12" cy="12" r="2.6" fill="#ff6b2c"/></svg></span>20px</div>
+  </div>
+
+  <!-- 4 rift -->
+  <div class="opt" data-hermes-send="Use the RIFT mark for KRIVEN — recut the assets.">
+    <div class="tile">
+      <svg width="50" height="50" viewBox="0 0 24 24">
+        <path d="M4.4 6.4 10.2 10.6 7.4 19 1.6 14.8z" fill="#f8fafc"/>
+        <path d="M13.8 10.6 19.6 6.4 22.4 14.8 16.6 19z" fill="#ff6b2c"/>
+      </svg>
+    </div>
+    <div class="name">4 · RIFT</div>
+    <div class="why">Two shards with the slit between them — the name drawn as a gap. Sharpest silhouette of the six.</div>
+    <div class="tiny"><span class="chip"><svg width="15" height="15" viewBox="0 0 24 24"><path d="M4.4 6.4 10.2 10.6 7.4 19 1.6 14.8z" fill="#f8fafc"/><path d="M13.8 10.6 19.6 6.4 22.4 14.8 16.6 19z" fill="#ff6b2c"/></svg></span>20px</div>
+  </div>
+
+  <!-- 5 panel -->
+  <div class="opt" data-hermes-send="Use the PANEL mark for KRIVEN — recut the assets.">
+    <div class="tile">
+      <svg width="50" height="50" viewBox="0 0 24 24" fill="none">
+        <rect x="2.6" y="6" width="18.8" height="12" rx="3.2" stroke="#f8fafc" stroke-width="2"/>
+        <circle cx="7.4" cy="12" r="1.7" fill="#ff6b2c"/>
+        <circle cx="12" cy="12" r="1.7" fill="#f8fafc" opacity=".45"/>
+        <circle cx="16.6" cy="12" r="1.7" fill="#f8fafc" opacity=".45"/>
+      </svg>
+    </div>
+    <div class="name">5 · PANEL</div>
+    <div class="why">A faceplate with three indicators, one lit. Ties straight into the “WORKSHOP · ONLINE” strip on the profile.</div>
+    <div class="tiny"><span class="chip"><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><rect x="2.8" y="6.4" width="18.4" height="11.2" rx="3" stroke="#f8fafc" stroke-width="3"/><circle cx="8.6" cy="12" r="2.4" fill="#ff6b2c"/><circle cx="15.4" cy="12" r="2.4" fill="#f8fafc" opacity=".55"/></svg></span>20px</div>
+  </div>
+
+  <!-- 6 orbit -->
+  <div class="opt" data-hermes-send="Use the ORBIT mark for KRIVEN — recut the assets.">
+    <div class="tile">
+      <svg width="50" height="50" viewBox="0 0 24 24" fill="none">
+        <ellipse cx="12" cy="12" rx="8.8" ry="3.9" transform="rotate(-24 12 12)" stroke="#f8fafc" stroke-width="1.9"/>
+        <circle cx="12" cy="12" r="3.2" fill="#ff6b2c"/>
+        <circle cx="18.7" cy="8.2" r="1.5" fill="#f8fafc"/>
+      </svg>
+    </div>
+    <div class="name">6 · ORBIT</div>
+    <div class="why">The quiet one: core, ring, satellite. Least personality, least risk, works behind any headline.</div>
+    <div class="tiny"><span class="chip"><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><ellipse cx="12" cy="12" rx="8.6" ry="4.6" transform="rotate(-24 12 12)" stroke="#f8fafc" stroke-width="3"/><circle cx="12" cy="12" r="3.6" fill="#ff6b2c"/></svg></span>20px</div>
+  </div>
+
+</div>
+
+<div class="foot">
+  <b>My order:</b> TALLY, then SLAB, then PUNCH. Tally is the only one on this page that could not belong to another company — it comes out of the maintenance sheets and the five-bar gate, and it stays readable at 20px because it is just strokes.<br>
+  <b>Dropped from the first sheet:</b> aperture, chevrons, reticle, diamonds and the spark — each was either stock iconography or mush at 20px.
+</div>
+</body>
+</html>

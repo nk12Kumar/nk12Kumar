@@ -1,0 +1,159 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; }
+  body {
+    font-family: var(--font-body, -apple-system, "Segoe UI", system-ui, sans-serif);
+    color: var(--foreground, #e6edf3);
+    margin: 0; padding: 2px 6px 20px; width: 640px;
+  }
+  .head { margin-bottom: 14px; }
+  .head h1 { font-size: 17px; margin: 0 0 3px; letter-spacing: -0.2px; }
+  .head span { font-size: 12.5px; color: var(--muted-foreground, #8b949e); }
+  .grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+  .opt {
+    padding: 10px 8px 9px; border: 1px solid var(--border, #30363d); border-radius: 13px;
+    background: var(--card, rgba(255,255,255,0.02)); cursor: pointer; text-align: center;
+    transition: transform .12s ease, border-color .12s ease;
+  }
+  .opt:hover { transform: translateY(-2px); border-color: #ff6b2c; }
+  .tile {
+    width: 68px; height: 68px; border-radius: 18px; margin: 0 auto 8px; display: grid; place-items: center;
+    background: linear-gradient(135deg, #243244, #080b10);
+    border: 1px solid rgba(255,107,44,.45);
+    box-shadow: 0 2px 10px rgba(0,0,0,.25);
+  }
+  .name { font-size: 12px; font-weight: 700; letter-spacing: .5px; }
+  .why { font-size: 10.5px; line-height: 1.35; color: var(--muted-foreground, #8b949e); margin-top: 3px; min-height: 28px; }
+  .tiny { display: flex; align-items: center; justify-content: center; gap: 5px; margin-top: 6px; font-size: 9px; color: var(--muted-foreground, #8b949e); }
+  .tiny .chip { width: 20px; height: 20px; border-radius: 6px; display: grid; place-items: center; background: linear-gradient(135deg,#243244,#080b10); border: 1px solid rgba(255,107,44,.35); }
+  .foot { font-size: 11.5px; line-height: 1.5; color: var(--muted-foreground, #8b949e); margin-top: 12px; }
+</style>
+</head>
+<body>
+<div class="head">
+  <h1>KRIVEN — eight abstract marks</h1>
+  <span>no letter, no monogram · each shown at 68px and again at 20px, where it has to survive</span>
+</div>
+
+<div class="grid">
+
+  <!-- A rift -->
+  <div class="opt" data-hermes-send="Use logo A (rift shards) for KRIVEN — recut the assets.">
+    <div class="tile">
+      <svg width="46" height="46" viewBox="0 0 24 24">
+        <path d="M4.8 6.4 10.4 10.4 7.6 18.8 2 14.8z" fill="#f8fafc"/>
+        <path d="M13.6 10.4 19.2 6.4 22 14.8 16.4 18.8z" fill="#ff6b2c"/>
+      </svg>
+    </div>
+    <div class="name">A · RIFT</div>
+    <div class="why">Two shards and the slit between them — the name drawn as a gap.</div>
+    <div class="tiny"><span class="chip"><svg width="15" height="15" viewBox="0 0 24 24"><path d="M4.8 6.4 10.4 10.4 7.6 18.8 2 14.8z" fill="#f8fafc"/><path d="M13.6 10.4 19.2 6.4 22 14.8 16.4 18.8z" fill="#ff6b2c"/></svg></span>20px</div>
+  </div>
+
+  <!-- B aperture -->
+  <div class="opt" data-hermes-send="Use logo B (aperture) for KRIVEN — recut the assets.">
+    <div class="tile">
+      <svg width="46" height="46" viewBox="0 0 24 24" fill="none">
+        <circle cx="12" cy="12" r="8.4" stroke="#f8fafc" stroke-width="2.1" stroke-dasharray="39 13.5" stroke-linecap="round" transform="rotate(-60 12 12)"/>
+        <circle cx="12" cy="12" r="3.1" fill="#ff6b2c"/>
+      </svg>
+    </div>
+    <div class="name">B · APERTURE</div>
+    <div class="why">An open ring with an orange core. Lens, shutter, always mid-work.</div>
+    <div class="tiny"><span class="chip"><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8.4" stroke="#f8fafc" stroke-width="2.6" stroke-dasharray="39 13.5" transform="rotate(-60 12 12)"/><circle cx="12" cy="12" r="3.1" fill="#ff6b2c"/></svg></span>20px</div>
+  </div>
+
+  <!-- C orbit -->
+  <div class="opt" data-hermes-send="Use logo C (orbit) for KRIVEN — recut the assets.">
+    <div class="tile">
+      <svg width="46" height="46" viewBox="0 0 24 24" fill="none">
+        <ellipse cx="12" cy="12" rx="8.8" ry="3.9" transform="rotate(-24 12 12)" stroke="#f8fafc" stroke-width="1.8"/>
+        <circle cx="12" cy="12" r="3.2" fill="#ff6b2c"/>
+        <circle cx="18.7" cy="8.2" r="1.5" fill="#f8fafc"/>
+      </svg>
+    </div>
+    <div class="name">C · ORBIT</div>
+    <div class="why">Core, ring, one satellite. Abstract but unmistakably software.</div>
+    <div class="tiny"><span class="chip"><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><ellipse cx="12" cy="12" rx="9" ry="4" transform="rotate(-24 12 12)" stroke="#f8fafc" stroke-width="2"/><circle cx="12" cy="12" r="3.4" fill="#ff6b2c"/></svg></span>20px</div>
+  </div>
+
+  <!-- D slab -->
+  <div class="opt" data-hermes-send="Use logo D (slab stack) for KRIVEN — recut the assets.">
+    <div class="tile">
+      <svg width="46" height="46" viewBox="0 0 24 24">
+        <path d="M12 2.6 20 6.6 12 10.6 4 6.6z" fill="#ff6b2c"/>
+        <path d="M12 8.4 20 12.4 12 16.4 4 12.4z" fill="#f8fafc"/>
+        <path d="M12 14.2 20 18.2 12 22.2 4 18.2z" fill="#f8fafc" opacity=".5"/>
+      </svg>
+    </div>
+    <div class="name">D · SLAB</div>
+    <div class="why">Three machined plates stacked in space. Solid, calm, industrial.</div>
+    <div class="tiny"><span class="chip"><svg width="15" height="15" viewBox="0 0 24 24"><path d="M12 3 19.4 6.8 12 10.6 4.6 6.8z" fill="#ff6b2c"/><path d="M12 9 19.4 12.8 12 16.6 4.6 12.8z" fill="#f8fafc"/></svg></span>20px</div>
+  </div>
+
+  <!-- E chevron -->
+  <div class="opt" data-hermes-send="Use logo E (chevrons) for KRIVEN — recut the assets.">
+    <div class="tile">
+      <svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="square" stroke-linejoin="miter">
+        <path d="M4.2 5.6 10.8 12 4.2 18.4" stroke="#f8fafc" opacity=".45"/>
+        <path d="M9.2 5.6 15.8 12 9.2 18.4" stroke="#f8fafc"/>
+        <path d="M14.2 5.6 20.8 12 14.2 18.4" stroke="#ff6b2c"/>
+      </svg>
+    </div>
+    <div class="name">E · CHEVRON</div>
+    <div class="why">Nested arrows, faded behind and hot in front. Direction, not a letter.</div>
+    <div class="tiny"><span class="chip"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke-width="3" stroke-linecap="square"><path d="M4.2 5.6 10.8 12 4.2 18.4" stroke="#f8fafc" opacity=".45"/><path d="M9.2 5.6 15.8 12 9.2 18.4" stroke="#f8fafc"/><path d="M14.2 5.6 20.8 12 14.2 18.4" stroke="#ff6b2c"/></svg></span>20px</div>
+  </div>
+
+  <!-- F reticle -->
+  <div class="opt" data-hermes-send="Use logo F (reticle) for KRIVEN — recut the assets.">
+    <div class="tile">
+      <svg width="46" height="46" viewBox="0 0 24 24" fill="none">
+        <circle cx="12" cy="12" r="6.9" stroke="#f8fafc" stroke-width="1.7" opacity=".65"/>
+        <path d="M12 2.4v4.6M12 17v4.6M2.4 12h4.6M17 12h4.6" stroke="#f8fafc" stroke-width="2.2" stroke-linecap="square"/>
+        <circle cx="12" cy="12" r="1.9" fill="#ff6b2c"/>
+      </svg>
+    </div>
+    <div class="name">F · RETICLE</div>
+    <div class="why">A crosshair that says measured, tested, calibrated.</div>
+    <div class="tiny"><span class="chip"><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="7.2" stroke="#f8fafc" stroke-width="2" opacity=".6"/><path d="M12 2.6v4.6M12 16.8v4.6M2.6 12h4.6M16.8 12h4.6" stroke="#f8fafc" stroke-width="3"/><circle cx="12" cy="12" r="2" fill="#ff6b2c"/></svg></span>20px</div>
+  </div>
+
+  <!-- G nest -->
+  <div class="opt" data-hermes-send="Use logo G (nested diamonds) for KRIVEN — recut the assets.">
+    <div class="tile">
+      <svg width="46" height="46" viewBox="0 0 24 24" fill="none">
+        <rect x="4.4" y="4.4" width="15.2" height="15.2" transform="rotate(45 12 12)" stroke="#f8fafc" stroke-width="1.6" opacity=".55"/>
+        <rect x="7.6" y="7.6" width="8.8" height="8.8" transform="rotate(45 12 12)" stroke="#f8fafc" stroke-width="1.8"/>
+        <circle cx="12" cy="12" r="1.9" fill="#ff6b2c"/>
+      </svg>
+    </div>
+    <div class="name">G · NEST</div>
+    <div class="why">Diamond inside diamond, orange core. Quiet and premium.</div>
+    <div class="tiny"><span class="chip"><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><rect x="4.4" y="4.4" width="15.2" height="15.2" transform="rotate(45 12 12)" stroke="#f8fafc" stroke-width="2" opacity=".55"/><rect x="8.4" y="8.4" width="7.2" height="7.2" transform="rotate(45 12 12)" stroke="#f8fafc" stroke-width="2.2"/><circle cx="12" cy="12" r="2" fill="#ff6b2c"/></svg></span>20px</div>
+  </div>
+
+  <!-- H spark -->
+  <div class="opt" data-hermes-send="Use logo H (spark) for KRIVEN — recut the assets.">
+    <div class="tile">
+      <svg width="46" height="46" viewBox="0 0 24 24">
+        <path d="M12 2.6c1 5 3.4 7.4 8.4 8.4-5 1-7.4 3.4-8.4 8.4-1-5-3.4-7.4-8.4-8.4 5-1 7.4-3.4 8.4-8.4z" fill="#f8fafc"/>
+        <rect x="16.4" y="16.4" width="3.4" height="3.4" fill="#ff6b2c"/>
+      </svg>
+    </div>
+    <div class="name">H · SPARK</div>
+    <div class="why">A four-point star with one orange corner cut. Modern, sharp, common.</div>
+    <div class="tiny"><span class="chip"><svg width="15" height="15" viewBox="0 0 24 24"><path d="M12 2.6c1 5 3.4 7.4 8.4 8.4-5 1-7.4 3.4-8.4 8.4-1-5-3.4-7.4-8.4-8.4 5-1 7.4-3.4 8.4-8.4z" fill="#f8fafc"/><rect x="16" y="16" width="4" height="4" fill="#ff6b2c"/></svg></span>20px</div>
+  </div>
+
+</div>
+
+<div class="foot">
+  <b>At 20px:</b> RIFT, CHEVRON and SLAB keep their shape best. NEST and RETICLE get faint but stay readable. APERTURE loses its gap and starts to look like a plain circle.<br>
+  <b>What each one promises:</b> RIFT and CHEVRON say speed and edge; SLAB and RETICLE say instruments and precision; ORBIT and NEST say software that quietly runs itself; SPARK says new and expensive.
+</div>
+</body>
+</html>
