@@ -4,3 +4,10 @@ logos-*.png
 kriven-*.png
 marks*.png
 px*.png
+banner-*.png
+brand-*.png
+icon-*.png
+lockup-*.png
+word-*.png
+__pycache__/
+*.pyc
