@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" role="img" aria-label="KRIVEN">
+  <rect x="0.5" y="0.5" width="23" height="23" rx="5.4" fill="#0b1424" stroke="#0a9bff" stroke-width="1" stroke-opacity="0.7"/>
+  <g stroke="#ffffff" stroke-width="4" stroke-linecap="butt" stroke-linejoin="miter" fill="none">
+    <path d="M7.4 3.6v16.8"/><path d="M17.4 3.6 10 12l7.4 8.4"/>
+  </g>
+</svg>

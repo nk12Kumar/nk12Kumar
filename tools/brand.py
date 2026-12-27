@@ -185,6 +185,18 @@ def icon(size: int, radius: float = 5.2) -> str:
 """
 
 
+def icon_small(size: int = 32) -> str:
+    """Favicon / tray variant: no orbit, no gradients, heavier K. The full mark
+    turns to mush below 24px; this one survives."""
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{size}" height="{size}" viewBox="0 0 24 24" role="img" aria-label="KRIVEN">
+  <rect x="0.5" y="0.5" width="23" height="23" rx="5.4" fill="#0b1424" stroke="{BLUE}" stroke-width="1" stroke-opacity="0.7"/>
+  <g stroke="#ffffff" stroke-width="4" stroke-linecap="butt" stroke-linejoin="miter" fill="none">
+    <path d="M7.4 3.6v16.8"/><path d="M17.4 3.6 10 12l7.4 8.4"/>
+  </g>
+</svg>
+"""
+
+
 def lockup(theme: str, width: int = 1200) -> str:
     dark = theme == "dark"
     bg = NAVY if dark else "#ffffff"
@@ -259,6 +271,7 @@ def banner(theme: str) -> str:
 def main() -> None:
     for name, body in (
         ("kriven-icon.svg", icon(512)),
+        ("kriven-icon-small.svg", icon_small(64)),
         ("kriven-lockup-dark.svg", lockup("dark")),
         ("kriven-lockup-light.svg", lockup("light")),
         ("brand-banner-dark.svg", banner("dark")),
