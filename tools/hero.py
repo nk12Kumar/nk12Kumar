@@ -74,7 +74,7 @@ def main() -> None:
     card(canvas, ASSETS / "projects" / "yazh.webp", (1140, 96, 440, 248))
     card(canvas, ASSETS / "projects" / "cachyos.webp", (480, 30, 640, 360), radius=24)
 
-    out = ASSETS / "hero.png"
+    out = ASSETS / "hero-row.png"
     canvas.save(out, "PNG", optimize=True)
     print("  assets/hero.png", out.stat().st_size // 1024, "KB")
 
