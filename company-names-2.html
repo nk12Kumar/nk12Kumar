@@ -1,0 +1,165 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  * { box-sizing: border-box; }
+  body {
+    font-family: var(--font-body, -apple-system, "Segoe UI", system-ui, sans-serif);
+    color: var(--foreground, #e6edf3);
+    margin: 0; padding: 2px 6px 20px; width: 626px;
+  }
+  .head { margin-bottom: 14px; }
+  .head h1 { font-size: 17px; margin: 0 0 3px; letter-spacing: -0.2px; }
+  .head span { font-size: 12.5px; color: var(--muted-foreground, #8b949e); }
+
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+  .opt {
+    display: flex; gap: 11px; align-items: center;
+    padding: 11px; border: 1px solid var(--border, #30363d); border-radius: 12px;
+    background: var(--card, rgba(255,255,255,0.02)); cursor: pointer;
+    transition: transform .12s ease, border-color .12s ease;
+  }
+  .opt:hover { transform: translateY(-1px); border-color: var(--accent, #f0a04b); }
+  .big { width: 52px; height: 52px; border-radius: 14px; flex: 0 0 52px; display: grid; place-items: center; }
+  .body { min-width: 0; flex: 1; }
+  .name { font-size: 14.5px; font-weight: 700; letter-spacing: 0.4px; }
+  .sound { font-size: 11.5px; color: var(--muted-foreground, #8b949e); line-height: 1.35; margin-top: 2px; }
+  .meta { display: flex; align-items: center; gap: 6px; margin-top: 5px; }
+  .small { width: 20px; height: 20px; opacity: .9; }
+  .badge { font-size: 9.5px; letter-spacing: .5px; text-transform: uppercase; padding: 1.5px 5px; border-radius: 5px; border: 1px solid var(--border); }
+  .clear { color: #3fb950; border-color: rgba(63,185,80,.45); }
+  .thin { color: #d29922; border-color: rgba(210,153,34,.45); }
+  .busy { color: #f85149; border-color: rgba(248,81,73,.45); }
+  .foot { font-size: 11.5px; line-height: 1.5; color: var(--muted-foreground, #8b949e); margin-top: 12px; }
+</style>
+</head>
+<body>
+<div class="head">
+  <h1>Eight invented names, Wolfcorp direction</h1>
+  <span>click one to recut the profile · badge = how crowded that name already is</span>
+</div>
+
+<div class="grid">
+
+  <!-- NORDAAL -->
+  <div class="opt" data-hermes-send="Use the name Nordaal — recut the profile with it.">
+    <div class="big" style="background:linear-gradient(135deg,#1d4ed8,#0b1220); border:1px solid rgba(147,197,253,.45)">
+      <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#e8f1ff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M6.5 18.5V5.5l11 13V5.5"/><circle cx="18.6" cy="4.4" r="1.5" fill="#fbbf24" stroke="none"/>
+      </svg>
+    </div>
+    <div class="body">
+      <div class="name">NORDAAL</div>
+      <div class="sound">Nordic, cold, corporate. Says “systems” on its own.</div>
+      <div class="meta"><svg class="small" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6.5 18.5V5.5l11 13V5.5"/></svg><span class="badge clear">free</span></div>
+    </div>
+  </div>
+
+  <!-- ELSVEN -->
+  <div class="opt" data-hermes-send="Use the name Elsven — recut the profile with it.">
+    <div class="big" style="background:linear-gradient(135deg,#a78bfa,#4c1d95); border:1px solid rgba(196,181,253,.45)">
+      <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#f5f3ff" stroke-width="2.2" stroke-linecap="round">
+        <path d="M6.5 6.5h11"/><path d="M6.5 12h7.5"/><path d="M6.5 17.5h11"/><circle cx="17.6" cy="12" r="1.4" fill="#f5f3ff" stroke="none"/>
+      </svg>
+    </div>
+    <div class="body">
+      <div class="name">ELSVEN</div>
+      <div class="sound">Scandi-soft, a founder name that could be a font.</div>
+      <div class="meta"><svg class="small" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M7 7h10M7 12h7M7 17h10"/></svg><span class="badge clear">free</span></div>
+    </div>
+  </div>
+
+  <!-- KORVAX -->
+  <div class="opt" data-hermes-send="Use the name Korvax — recut the profile with it.">
+    <div class="big" style="background:linear-gradient(135deg,#22d3ee,#0e7490); border:1px solid rgba(103,232,249,.45)">
+      <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#062a33" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M12 3.4 19.4 7.6v8.8L12 20.6 4.6 16.4V7.6z"/><path d="M9 9l6 6M15 9l-6 6"/>
+      </svg>
+    </div>
+    <div class="body">
+      <div class="name">KORVAX</div>
+      <div class="sound">Sci-fi machine-builder. The most Wolfcorp of the eight.</div>
+      <div class="meta"><svg class="small" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M12 3.4 19.4 7.6v8.8L12 20.6 4.6 16.4V7.6z"/><path d="M9.4 9.4l5.2 5.2M14.6 9.4l-5.2 5.2"/></svg><span class="badge thin">1 agency</span></div>
+    </div>
+  </div>
+
+  <!-- NYXEN -->
+  <div class="opt" data-hermes-send="Use the name Nyxen — recut the profile with it.">
+    <div class="big" style="background:linear-gradient(135deg,#1f2937,#080b10); border:1px solid rgba(148,163,184,.45)">
+      <svg width="28" height="28" viewBox="0 0 24 24" fill="#f8fafc">
+        <path d="M12 4.4a7.6 7.6 0 1 0 7.6 7.6 5.9 5.9 0 0 1-7.6-7.6z"/>
+        <circle cx="18.4" cy="5.6" r="1.4" fill="#f0a04b"/>
+      </svg>
+    </div>
+    <div class="body">
+      <div class="name">NYXEN</div>
+      <div class="sound">Night-tech, AI-startup sleek. Sounds expensive.</div>
+      <div class="meta"><svg class="small" viewBox="0 0 24 24" fill="currentColor"><path d="M12 4.4a7.6 7.6 0 1 0 7.6 7.6 5.9 5.9 0 0 1-7.6-7.6z"/></svg><span class="badge busy">3 users</span></div>
+    </div>
+  </div>
+
+  <!-- KRIVEN -->
+  <div class="opt" data-hermes-send="Use the name Kriven — recut the profile with it.">
+    <div class="big" style="background:linear-gradient(135deg,#64748b,#1e293b); border:1px solid rgba(203,213,225,.35)">
+      <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#f1f5f9" stroke-width="2.4" stroke-linecap="round">
+        <path d="M7 4.8v14.4"/><path d="M7 12l7-7.2"/><path d="M7 12l7 7.2"/>
+      </svg>
+    </div>
+    <div class="body">
+      <div class="name">KRIVEN</div>
+      <div class="sound">Hard, metal-bench, slightly Eastern European.</div>
+      <div class="meta"><svg class="small" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M8 5v14"/><path d="M8 12l6.5-7"/><path d="M8 12l6.5 7"/></svg><span class="badge clear">free</span></div>
+    </div>
+  </div>
+
+  <!-- OVRIK -->
+  <div class="opt" data-hermes-send="Use the name Ovrik — recut the profile with it.">
+    <div class="big" style="background:linear-gradient(135deg,#fb7185,#9f1239); border:1px solid rgba(253,164,175,.45)">
+      <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff1f2" stroke-width="2.2" stroke-linecap="round">
+        <circle cx="12" cy="12" r="7.2"/><path d="M12 4.8 14.6 12 12 19.2"/>
+      </svg>
+    </div>
+    <div class="body">
+      <div class="name">OVRIK</div>
+      <div class="sound">Short, technical, easy on the phone in German.</div>
+      <div class="meta"><svg class="small" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><circle cx="12" cy="12" r="7"/><path d="M12 5v14"/></svg><span class="badge thin">1 lab</span></div>
+    </div>
+  </div>
+
+  <!-- IVELD -->
+  <div class="opt" data-hermes-send="Use the name Iveld — recut the profile with it.">
+    <div class="big" style="background:linear-gradient(135deg,#fbbf24,#b45309); border:1px solid rgba(252,211,77,.45)">
+      <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#2a1a05" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M7 6.5 12 12l-5 5.5"/><path d="M13.5 6.5 18.5 12l-5 5.5"/>
+      </svg>
+    </div>
+    <div class="body">
+      <div class="name">IVELD</div>
+      <div class="sound">Reads as “I weld”. Maker energy, workshop-floor cool.</div>
+      <div class="meta"><svg class="small" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 6.5 12 12l-5 5.5"/><path d="M13.5 6.5 18.5 12l-5 5.5"/></svg><span class="badge clear">free</span></div>
+    </div>
+  </div>
+
+  <!-- VYREN -->
+  <div class="opt" data-hermes-send="Use the name Vyren — recut the profile with it.">
+    <div class="big" style="background:linear-gradient(135deg,#a3e635,#3f6212); border:1px solid rgba(190,242,100,.45)">
+      <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#1a2e05" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M5.6 6l6.4 12 6.4-12"/><path d="M9 6h6"/>
+      </svg>
+    </div>
+    <div class="body">
+      <div class="name">VYREN</div>
+      <div class="sound">Smooth futuristic, the one that ages best on a logo.</div>
+      <div class="meta"><svg class="small" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6.5 12 18l6-11.5"/></svg><span class="badge busy">3 users</span></div>
+    </div>
+  </div>
+
+</div>
+
+<div class="foot">
+  <b>How I read it:</b> NORDAAL is the cleanest trade — free name, corporate weight, works in a German email signature. KORVAX and NYXEN sound the most “Wolfcorp”, but both already belong to small shops, which only matters if you plan to register or buy a domain this month.<br>
+  <b>Say a word and I bend it:</b> the same list can become NORDAAL SYSTEMS, KORVAX LABS, VYREN WORKS — the suffix usually frees a taken name.
+</div>
+</body>
+</html>
