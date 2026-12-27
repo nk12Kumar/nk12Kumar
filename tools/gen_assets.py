@@ -111,6 +111,7 @@ LETTERS = {
     "kisukisu": "K",
     "lilt": "L",
     "dual-boot": "S",
+    "mep": "M",
 }
 
 LOGOS = {
@@ -122,6 +123,7 @@ LOGOS = {
     "kisukisu": ("#818cf8", "#1e1b4b"),
     "lilt": ("#7dd3fc", "#0c3550"),
     "dual-boot": ("#94a3b8", "#1e293b"),
+    "mep": ("#60a5fa", "#0c1a3a"),
 }
 
 

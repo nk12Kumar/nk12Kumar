@@ -8,11 +8,15 @@
   <a href="mailto:nkneeraj12@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/mail-dark.svg"><img src="assets/links/mail-light.svg" alt="nkneeraj12@gmail.com" height="40"></picture></a>
 </p>
 
-I'm Neeraj, founder of **KRIVEN**, a one-person software studio in Düsseldorf. I build desktop software for the places where paper lists, spreadsheets and half-remembered knowledge still run the show: the maintenance board on a factory floor, a box of drifting controllers on a shop bench, a veena teacher's stack of lesson notebooks, a second Linux desktop that has to fit in one window.
+I'm Neeraj, founder of **KRIVEN**, a one-person software studio in Düsseldorf. I build desktop software for the places where paper lists, spreadsheets and half-remembered knowledge still run the show — a factory floor's maintenance board, a box of drifting controllers on a shop bench, a veena teacher's stack of lesson notebooks, a second Linux desktop that has to fit inside one window.
 
-Windows first, offline first, one double-click to open. Every project below ends as something a non-technical person can actually run.
+Windows first, offline first, one double-click to open. Everything here ships as something a non-technical person can actually run.
 
 <sub>KRIVEN is not a word in any language. It looked good in capitals and it still does.</sub>
+
+<p><img src="assets/hero.png" width="100%" alt="Three KRIVEN apps side by side: the Factooooo maintenance dashboard, the CachyOS Switch window and the Yazh studio dashboard"></p>
+
+<p align="center"><sub><b><a href="#open-source">Open source</a></b> &nbsp;·&nbsp; <b><a href="#things-you-can-download">Downloads</a></b> &nbsp;·&nbsp; <b><a href="#the-workshop">The workshop</a></b> &nbsp;·&nbsp; <b><a href="#stack">Stack</a></b> &nbsp;·&nbsp; <b><a href="#work-with-me">Contact</a></b></sub></p>
 
 ## Open source
 
@@ -41,28 +45,41 @@ Also in the open: **[Enna Ragam?](https://github.com/nk12Kumar/enna-ragam)** —
   <tr>
     <td width="64" align="center"><img src="assets/logos/factooooo.svg" width="36" height="36" alt=""></td>
     <td><b><a href="https://nk12kumar.github.io/factooooo-preview/">Factooooo</a></b><br>A factory's maintenance on one PC: work orders, machine history, calendar, PDF reports. Portable <code>.exe</code>, double-click, done.</td>
+    <td width="118" align="right"><sub>v0.17.0<br>22 Nov 2026</sub></td>
+  </tr>
+  <tr>
+    <td width="64" align="center"><img src="assets/logos/mep.svg" width="36" height="36" alt=""></td>
+    <td><b><a href="https://github.com/nk12Kumar/mep-portal-releases">Manufacturing Enterprise Portal</a></b><br>One login for the plant: tasks, production, inventory, quality, purchasing, HR and reports, with permissions and an audit trail on every action. Portable preview build.</td>
+    <td width="118" align="right"><sub>v1.1<br>11 Dec 2026</sub></td>
   </tr>
   <tr>
     <td width="64" align="center"><img src="assets/logos/yazh.svg" width="36" height="36" alt=""></td>
     <td><b><a href="https://nk12kumar.github.io/yazh-releases/">Yazh</a></b><br>A calm studio app for veena teachers: students, lessons, fees and practice notes, with the monthly paperwork already filled in.</td>
+    <td width="118" align="right"><sub>v1.18.0<br>13 Nov 2026</sub></td>
   </tr>
   <tr>
     <td width="64" align="center"><img src="assets/logos/enna-ragam.svg" width="36" height="36" alt=""></td>
     <td><b><a href="https://nk12kumar.github.io/enna-ragam-preview/">Enna Ragam?</a></b><br>Listens through the microphone and names the Carnatic raga — 990 ragas, 37 talas and 2,400 compositions to browse.</td>
+    <td width="118" align="right"><sub>v0.1.0<br>27 Nov 2026</sub></td>
   </tr>
   <tr>
     <td width="64" align="center"><img src="assets/logos/cachyos.svg" width="36" height="36" alt=""></td>
     <td><b><a href="https://nk12kumar.github.io/cachyos-switch-releases/">CachyOS Switch</a></b><br>A full CachyOS Linux desktop as a window on Windows, or a straight reboot into it. No USB stick, no repartitioning, no panic.</td>
+    <td width="118" align="right"><sub>builds<br>on the site</sub></td>
   </tr>
   <tr>
     <td width="64" align="center"><img src="assets/logos/lilt.svg" width="36" height="36" alt=""></td>
     <td><b><a href="https://github.com/nk12Kumar/lilt-releases">Lilt</a></b><br>A floating lyrics widget: always on top, lyrics fetched and translated, half-transparent so it never wins a fight with your player.</td>
+    <td width="118" align="right"><sub>v0.2.0<br>2 Dec 2026</sub></td>
   </tr>
   <tr>
     <td width="64" align="center"><img src="assets/logos/kisukisu.svg" width="36" height="36" alt=""></td>
     <td><b><a href="https://github.com/nk12Kumar/kisukisu-project">KisuKisu</a></b><br>A small end-to-end encrypted messenger for a group of friends who would rather not be the product. Design and security model are public; the code stays private.</td>
+    <td width="118" align="right"><sub>in<br>development</sub></td>
   </tr>
 </table>
+
+<sub>Thirty-seven releases across everything on this page — the newest is MEP v1.1. Every Windows download is a single file: no installer, no account, no admin rights.</sub>
 
 ## The workshop
 
