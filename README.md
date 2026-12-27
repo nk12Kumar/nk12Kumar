@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://github.com/nk12Kumar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" alt="Neeraj Kumar Neelamegam, founder of Bolt &amp; Bean — desktop software for factory floors, music rooms and messy desks" width="100%"></picture></a>
+  <a href="https://github.com/nk12Kumar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" alt="Neeraj Kumar Neelamegam, founder of KRIVEN — desktop software for factory floors, music rooms and messy desks" width="100%"></picture></a>
 </p>
 
 <p align="center">
@@ -8,11 +8,11 @@
   <a href="mailto:nkneeraj12@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/mail-dark.svg"><img src="assets/links/mail-light.svg" alt="nkneeraj12@gmail.com" height="40"></picture></a>
 </p>
 
-I'm Neeraj, founder of **Bolt &amp; Bean**, a one-person software studio in Düsseldorf. I build desktop software for the places where paper lists, spreadsheets and half-remembered knowledge still run the show: the maintenance board on a factory floor, a box of drifting controllers on a shop bench, a veena teacher's stack of lesson notebooks, a second Linux desktop that has to fit in one window.
+I'm Neeraj, founder of **KRIVEN**, a one-person software studio in Düsseldorf. I build desktop software for the places where paper lists, spreadsheets and half-remembered knowledge still run the show: the maintenance board on a factory floor, a box of drifting controllers on a shop bench, a veena teacher's stack of lesson notebooks, a second Linux desktop that has to fit in one window.
 
 Windows first, offline first, one double-click to open. Every project below ends as something a non-technical person can actually run.
 
-<sub>The bean is the coffee. The bolt is the electricity. Both get consumed in quantity.</sub>
+<sub>KRIVEN is not a word in any language. It looked good in capitals and it still does.</sub>
 
 ## Open source
 
@@ -73,11 +73,11 @@ Also in the open: **[Enna Ragam?](https://github.com/nk12Kumar/enna-ragam)** —
 - **Boring on purpose.** Offline by default, data in a local SQLite file next to the app, no telemetry, no account, no cloud to be locked out of.
 
 <details>
-<summary><b>Why "Bolt &amp; Bean"?</b></summary>
+<summary><b>Why "KRIVEN"?</b></summary>
 
 <br>
 
-Because everything here is a bit of mechanical patience (the bolt) and a very long evening (the bean). The studio is one person, so the logo also had to survive being 26 pixels tall — a cup is easier to draw than a boardroom.
+Because it means nothing, and that is the whole point. No Minecraft network, no consultancy, no template owns the word — it looked good in capitals, it survived eight logo drafts and a rename, and it fits on a licence plate. A studio name really only has to do that.
 
 <!-- If you are reading the source: the good filter coffee is in the third drawer, behind the warranty cards. -->
 

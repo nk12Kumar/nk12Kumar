@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="264" viewBox="0 0 1200 264" role="img"
-     aria-label="Neeraj Kumar Neelamegam — founder of Bolt &amp; Bean. Desktop software for factory floors, music rooms and messy desks.">
+     aria-label="Neeraj Kumar Neelamegam — founder of KRIVEN. Desktop software for factory floors, music rooms and messy desks.">
   <defs>
     <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
       <path d="M28 0H0V28" fill="none" stroke="#30363d" stroke-width="1"/>
     </pattern>
     <linearGradient id="badge" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#1f2430"/><stop offset="1" stop-color="#0b0f16"/>
+      <stop offset="0" stop-color="#243244"/><stop offset="1" stop-color="#080b10"/>
     </linearGradient>
   </defs>
 
@@ -14,13 +14,13 @@
   <rect x="0.5" y="0.5" width="1199" height="263" fill="none" stroke="#30363d" opacity="0.7"/>
 
   <!-- company mark -->
-  <rect x="64" y="84" width="96" height="96" rx="26" fill="url(#badge)" stroke="#f0a04b" stroke-opacity="0.6"/>
+  <rect x="64" y="84" width="96" height="96" rx="26" fill="url(#badge)" stroke="#30363d"/>
+  <rect x="64" y="84" width="96" height="96" rx="26" fill="none" stroke="#ff6b2c" stroke-opacity="0.45"/>
   <g transform="translate(64 84) scale(4)">
-  <g fill="none" stroke="#f0a04b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M6.2 11.4h8.8l-1 6.3a2.5 2.5 0 0 1-2.5 2.1h-2.8a2.5 2.5 0 0 1-2.5-2.1z"/>
-    <path d="M15.2 12.4h1.5a2.4 2.4 0 0 1 0 4.8h-1.9"/>
-    <path d="M4.6 21.6h12.2"/>
-    <path d="M11.9 2.2 9.4 5.9h2.5L9.5 9.2"/>
+  <g stroke-width="2.3" stroke-linejoin="miter" fill="none">
+    <path d="M7.4 4.4v5.6M7.4 13.9v5.7" stroke="#f0a04b"/>
+    <path d="M17.8 4.4 9.1 12" stroke="#f0a04b"/>
+    <path d="M9.1 12l8.7 7.6" stroke="#ff6b2c"/>
   </g>
 </g>
 
@@ -28,7 +28,7 @@
   <text x="180" y="124" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#e6edf3" letter-spacing="-0.5">Neeraj Kumar Neelamegam</text>
 
   <text x="180" y="157" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="17" fill="#8b949e">
-    <tspan fill="#f0a04b" font-weight="600">Bolt &amp; Bean</tspan><tspan> · a one-person software studio in Düsseldorf</tspan>
+    <tspan fill="#ff6b2c" font-weight="700" letter-spacing="0.6">KRIVEN</tspan><tspan> · a one-person software studio in Düsseldorf</tspan>
   </text>
 
   <text x="180" y="192" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="16" fill="#e6edf3" opacity="0.85">desktop software for factory floors, music rooms and messy desks</text>
@@ -39,7 +39,7 @@
     <text x="18" y="26" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#8b949e" letter-spacing="1.4">WORKSHOP</text>
     <text x="182" y="26" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" fill="#58a6ff" letter-spacing="1.4">ONLINE</text>
     <circle cx="24" cy="48" r="5" fill="#3fb950"/>
-    <circle cx="48" cy="48" r="5" fill="#f0a04b">
+    <circle cx="48" cy="48" r="5" fill="#ff6b2c">
       <animate attributeName="opacity" values="1;0.25;1" dur="2.6s" repeatCount="indefinite"/>
     </circle>
     <circle cx="72" cy="48" r="5" fill="#8b949e" opacity="0.45"/>

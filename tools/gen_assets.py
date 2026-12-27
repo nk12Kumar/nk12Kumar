@@ -53,18 +53,19 @@ def write(path: Path, body: str) -> None:
 # Drawn in a 24x24 box so it can be dropped into any frame.
 # --------------------------------------------------------------------------
 
-CUP_MARK = """
-  <g fill="none" stroke="{c}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M6.2 11.4h8.8l-1 6.3a2.5 2.5 0 0 1-2.5 2.1h-2.8a2.5 2.5 0 0 1-2.5-2.1z"/>
-    <path d="M15.2 12.4h1.5a2.4 2.4 0 0 1 0 4.8h-1.9"/>
-    <path d="M4.6 21.6h12.2"/>
-    <path d="M11.9 2.2 9.4 5.9h2.5L9.5 9.2"/>
+BRAND = "#ff6b2c"
+
+K_MARK = """
+  <g stroke-width="2.3" stroke-linejoin="miter" fill="none">
+    <path d="M7.4 4.4v5.6M7.4 13.9v5.7" stroke="{c}"/>
+    <path d="M17.8 4.4 9.1 12" stroke="{c}"/>
+    <path d="M9.1 12l8.7 7.6" stroke="{a}"/>
   </g>
 """
 
 
-def mark(color: str) -> str:
-    return CUP_MARK.format(c=color)
+def mark(color: str, accent: str = BRAND) -> str:
+    return K_MARK.format(c=color, a=accent)
 
 
 # --------------------------------------------------------------------------
@@ -75,13 +76,13 @@ def banner(theme: str) -> str:
     t = THEMES[theme]
     w, h = 1200, 264
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img"
-     aria-label="Neeraj Kumar Neelamegam — founder of Bolt &amp; Bean. Desktop software for factory floors, music rooms and messy desks.">
+     aria-label="Neeraj Kumar Neelamegam — founder of KRIVEN. Desktop software for factory floors, music rooms and messy desks.">
   <defs>
     <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
       <path d="M28 0H0V28" fill="none" stroke="{t['grid']}" stroke-width="1"/>
     </pattern>
     <linearGradient id="badge" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#1f2430"/><stop offset="1" stop-color="#0b0f16"/>
+      <stop offset="0" stop-color="#243244"/><stop offset="1" stop-color="#080b10"/>
     </linearGradient>
   </defs>
 
@@ -90,14 +91,15 @@ def banner(theme: str) -> str:
   <rect x="0.5" y="0.5" width="{w - 1}" height="{h - 1}" fill="none" stroke="{t['line']}" opacity="0.7"/>
 
   <!-- company mark -->
-  <rect x="64" y="84" width="96" height="96" rx="26" fill="url(#badge)" stroke="{t['accent']}" stroke-opacity="0.6"/>
+  <rect x="64" y="84" width="96" height="96" rx="26" fill="url(#badge)" stroke="{t['line']}"/>
+  <rect x="64" y="84" width="96" height="96" rx="26" fill="none" stroke="{BRAND}" stroke-opacity="0.45"/>
   <g transform="translate(64 84) scale(4)">{mark(t['accent'])}</g>
 
   <!-- wordmark -->
   <text x="180" y="124" font-family="{SANS}" font-size="40" font-weight="700" fill="{t['text']}" letter-spacing="-0.5">Neeraj Kumar Neelamegam</text>
 
   <text x="180" y="157" font-family="{SANS}" font-size="17" fill="{t['muted']}">
-    <tspan fill="{t['accent']}" font-weight="600">Bolt &amp; Bean</tspan><tspan> · a one-person software studio in Düsseldorf</tspan>
+    <tspan fill="{BRAND}" font-weight="700" letter-spacing="0.6">KRIVEN</tspan><tspan> · a one-person software studio in Düsseldorf</tspan>
   </text>
 
   <text x="180" y="192" font-family="{SANS}" font-size="16" fill="{t['text']}" opacity="0.85">desktop software for factory floors, music rooms and messy desks</text>
@@ -108,7 +110,7 @@ def banner(theme: str) -> str:
     <text x="18" y="26" font-family="{MONO}" font-size="10.5" fill="{t['muted']}" letter-spacing="1.4">WORKSHOP</text>
     <text x="182" y="26" text-anchor="end" font-family="{MONO}" font-size="11" fill="{t['accent2']}" letter-spacing="1.4">ONLINE</text>
     <circle cx="24" cy="48" r="5" fill="#3fb950"/>
-    <circle cx="48" cy="48" r="5" fill="{t['accent']}">
+    <circle cx="48" cy="48" r="5" fill="{BRAND}">
       <animate attributeName="opacity" values="1;0.25;1" dur="2.6s" repeatCount="indefinite"/>
     </circle>
     <circle cx="72" cy="48" r="5" fill="{t['muted']}" opacity="0.45"/>
@@ -271,17 +273,17 @@ def main() -> None:
 
     # company mark, standalone (used for the org avatar and anywhere a single
     # tile is needed)
-    company = f"""<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 24 24" role="img" aria-label="Bolt &amp; Bean">
+    company = f"""<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 24 24" role="img" aria-label="KRIVEN">
   <defs>
     <linearGradient id="c" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#1b2130"/><stop offset="1" stop-color="#0a0d13"/>
+      <stop offset="0" stop-color="#243244"/><stop offset="1" stop-color="#080b10"/>
     </linearGradient>
   </defs>
-  <rect x="0.5" y="0.5" width="23" height="23" rx="5.2" fill="url(#c)" stroke="#f0a04b" stroke-opacity="0.6"/>
-  {mark("#f0a04b")}
+  <rect x="0.5" y="0.5" width="23" height="23" rx="5.2" fill="url(#c)" stroke="{BRAND}" stroke-opacity="0.5"/>
+  {mark("#f8fafc")}
 </svg>
 """
-    write(ASSETS / "bolt-and-bean.svg", company)
+    write(ASSETS / "kriven.svg", company)
 
     # project screenshots: keep them light enough to load fast
     try:
