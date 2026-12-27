@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://github.com/nk12Kumar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/brand-banner-dark.svg"><img src="assets/brand-banner-light.svg" alt="Neeraj Kumar Neelamegam, founder of KRIVEN — desktop software for factory floors, music rooms and messy desks" width="100%"></picture></a>
+  <a href="https://github.com/nk12Kumar"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/brand-header-dark.svg"><img src="assets/brand-header-light.svg" alt="Neeraj Kumar Neelamegam, founder of KRIVEN — desktop software for factory floors, music rooms and messy desks" width="100%"></picture></a>
 </p>
 
 <p align="center">
@@ -28,7 +28,7 @@ Windows first, offline first, one double-click to open. Every project below ends
       <a href="https://github.com/nk12Kumar/driftbusters"><img src="assets/projects/driftbusters.webp" width="100%" alt="Driftbusters: stick drift and trigger travel readout for a controller"></a>
       <h3><img src="assets/logos/driftbusters.svg" width="26" height="26" align="absmiddle" alt="">&nbsp; <a href="https://github.com/nk12Kumar/driftbusters">Driftbusters</a></h3>
       <p>A bench test for Xbox and PlayStation controllers: stick drift, trigger travel, deadzones, and a printable report for the shop. Answers the only question that matters at 11pm — is the stick drifting, or is it the game?</p>
-      <p><sub><b>Rust</b>, Tauri, React · Windows 10 and 11 · reads the raw HID, no drivers</sub></p>
+      <p><sub><b>Rust</b>, Tauri, React · Windows 10 and 11 · reads the raw HID, no drivers · <a href="https://github.com/nk12Kumar/driftbusters">Source</a></sub></p>
     </td>
   </tr>
 </table>

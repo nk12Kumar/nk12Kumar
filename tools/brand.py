@@ -55,19 +55,24 @@ GRADGLOW = """<radialGradient id="grad-gl" gradientUnits="userSpaceOnUse" cx="16
 </radialGradient>""".format(c=CYAN)
 
 
-def mark(bg: str, halo: float = 0.0) -> str:
-    """Arc first, then a background-coloured halo, then the letter on top —
-    that order is what makes the orbit pass behind the K."""
-    halo_layer = ""
-    if halo:
-        halo_layer = (
-            f'<g stroke="{bg}" stroke-width="{W + halo:.2f}" stroke-linecap="butt" fill="none">'
-            f'<path d="{STEM}"/><path d="{ARM_UP}"/><path d="{ARM_DN}"/></g>'
-        )
+def mark(halo: float = 2.4) -> str:
+    """The letter, with the orbit masked out behind it.
+
+    The earlier version hid the arc by painting a background-coloured stroke
+    behind the K, which showed up as a flat patch against the tile gradient.
+    A mask cuts the arc instead, so the tile keeps its gradient everywhere.
+    """
+    cut = (f'<g stroke="#000" stroke-width="{W + halo:.2f}" stroke-linecap="butt" fill="none">'
+           f'<path d="{STEM}"/><path d="{ARM_UP}"/><path d="{ARM_DN}"/></g>') if halo else ""
     return f"""
+<defs>
+  <mask id="orbit-cut" maskUnits="userSpaceOnUse" x="0" y="0" width="24" height="24">
+    <rect x="0" y="0" width="24" height="24" fill="#fff"/>
+    {cut}
+  </mask>
+</defs>
 <ellipse cx="12" cy="12" rx="{ORBIT_RX}" ry="{ORBIT_RY}" transform="rotate({ORBIT_ROT} 12 12)"
-         fill="none" stroke="url(#grad-cy)" stroke-width="0.78"/>
-{halo_layer}
+         fill="none" stroke="url(#grad-cy)" stroke-width="0.78" mask="url(#orbit-cut)"/>
 <g stroke-width="{W}" stroke-linecap="butt" stroke-linejoin="miter" fill="none">
   <path d="{STEM}" stroke="url(#grad-sv)"/>
   <path d="{ARM_UP}" stroke="url(#grad-cy)"/>
@@ -173,14 +178,14 @@ def icon_block(x: float, y: float, size: float) -> str:
             f'height="{size - 0.8:.1f}" rx="{size * 0.22:.1f}" fill="url(#tile)" '
             f'stroke="{BLUE}" stroke-opacity="0.5"/>'
             f'<g transform="translate({x + pad:.1f} {y + pad:.1f}) scale({size * 0.8 / 24:.3f})">'
-            f'{mark(TILE_BG, halo=2.6)}</g>')
+            f'{mark(halo=2.6)}</g>')
 
 
 def icon(size: int, radius: float = 5.2) -> str:
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{size}" height="{size}" viewBox="0 0 24 24" role="img" aria-label="KRIVEN">
   {defs()}
   <rect x="0.35" y="0.35" width="23.3" height="23.3" rx="{radius}" fill="url(#tile)" stroke="{BLUE}" stroke-opacity="0.55"/>
-  {mark(TILE_BG, halo=2.4)}
+  {mark(halo=2.4)}
 </svg>
 """
 
@@ -277,7 +282,7 @@ def avatar(size: int = 1024) -> str:
   <rect width="24" height="24" fill="#070c16"/>
   <circle cx="12" cy="12" r="11.5" fill="url(#tile)"/>
   <circle cx="12" cy="12" r="11.35" fill="none" stroke="{BLUE}" stroke-width="0.5" stroke-opacity="0.75"/>
-  <g transform="translate(12 12) scale(0.86) translate(-12 -12)">{mark('#0b1424', halo=2.2)}</g>
+  <g transform="translate(12 12) scale(0.86) translate(-12 -12)">{mark(halo=2.2)}</g>
 </svg>
 """
 
@@ -305,8 +310,8 @@ def main() -> None:
         ("kriven-icon-small.svg", icon_small(64)),
         ("kriven-lockup-dark.svg", lockup("dark")),
         ("kriven-lockup-light.svg", lockup("light")),
-        ("brand-banner-dark.svg", banner("dark")),
-        ("brand-banner-light.svg", banner("light")),
+        ("brand-header-dark.svg", banner("dark")),
+        ("brand-header-light.svg", banner("light")),
     ):
         p = ASSETS / name
         p.write_text(body, encoding="utf-8")
