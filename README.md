@@ -14,6 +14,8 @@ Windows first, offline first, one double-click to open. Everything here ships as
 
 <sub>KRIVEN is not a word in any language. It looked good in capitals and it still does.</sub>
 
+> **Open to a Werkstudent role in Düsseldorf.** If your team still runs on spreadsheets, paper lists and one person who remembers how it works, that is exactly the work I want to do — [say hello](mailto:nkneeraj12@gmail.com).
+
 <p align="center"><b><a href="#open-source">Open source</a></b> &nbsp;·&nbsp; <b><a href="#things-you-can-download">Downloads</a></b> &nbsp;·&nbsp; <b><a href="#the-workshop">The workshop</a></b> &nbsp;·&nbsp; <b><a href="#stack">Stack</a></b> &nbsp;·&nbsp; <b><a href="#work-with-me">Contact</a></b></p>
 
 <p><img src="assets/hero-row.png" width="100%" alt="Three KRIVEN apps side by side: the Factooooo maintenance dashboard, the CachyOS Switch window and the Yazh studio dashboard"></p>
