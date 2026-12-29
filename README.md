@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/neeraj-kumar-neelamegam-314521428"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/linkedin-dark.svg"><img src="assets/links/linkedin-light.svg" alt="LinkedIn" height="40"></picture></a>
   <a href="https://nk12kumar.github.io/kriven/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/site-dark.svg"><img src="assets/links/site-light.svg" alt="All downloads" height="40"></picture></a>
-  <a href="mailto:nkneeraj12@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/mail-dark.svg"><img src="assets/links/mail-light.svg" alt="nkneeraj12@gmail.com" height="40"></picture></a>
+  <a href="https://nk12kumar.github.io/kriven/#contact"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/mail-dark.svg"><img src="assets/links/mail-light.svg" alt="nkneeraj12@gmail.com" height="40"></picture></a>
 </p>
 
 I'm Neeraj, founder of **KRIVEN**, a one-person software studio in Düsseldorf. I build desktop software for the places where paper lists, spreadsheets and half-remembered knowledge still run the show — a factory floor's maintenance board, a box of drifting controllers on a shop bench, a veena teacher's stack of lesson notebooks, a second Linux desktop that has to fit inside one window.
@@ -14,7 +14,7 @@ Windows first, offline first, one double-click to open. Everything here ships as
 
 <sub>KRIVEN is not a word in any language. It looked good in capitals and it still does.</sub>
 
-> **Open to a Werkstudent role in Düsseldorf.** If your team still runs on spreadsheets, paper lists and one person who remembers how it works, that is exactly the work I want to do — [say hello](mailto:nkneeraj12@gmail.com).
+> **Open to a Werkstudent role in Düsseldorf.** If your team still runs on spreadsheets, paper lists and one person who remembers how it works, that is exactly the work I want to do — `nkneeraj12@gmail.com`.
 
 <p align="center"><b><a href="#open-source">Open source</a></b> &nbsp;·&nbsp; <b><a href="#things-you-can-download">Downloads</a></b> &nbsp;·&nbsp; <b><a href="#the-workshop">The workshop</a></b> &nbsp;·&nbsp; <b><a href="#stack">Stack</a></b> &nbsp;·&nbsp; <b><a href="#work-with-me">Contact</a></b></p>
 
