@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/neeraj-kumar-neelamegam-314521428"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/linkedin-dark.svg"><img src="assets/links/linkedin-light.svg" alt="LinkedIn" height="40"></picture></a>
-  <a href="https://nk12kumar.github.io/factooooo-preview/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/factooooo-dark.svg"><img src="assets/links/factooooo-light.svg" alt="Factooooo — downloads" height="40"></picture></a>
+  <a href="https://nk12kumar.github.io/kriven/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/site-dark.svg"><img src="assets/links/site-light.svg" alt="All downloads" height="40"></picture></a>
   <a href="mailto:nkneeraj12@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/mail-dark.svg"><img src="assets/links/mail-light.svg" alt="nkneeraj12@gmail.com" height="40"></picture></a>
 </p>
 
@@ -41,6 +41,8 @@ Windows first, offline first, one double-click to open. Everything here ships as
 Also in the open: **[Enna Ragam?](https://github.com/nk12Kumar/enna-ragam)** — Carnatic raga recognition with 990 ragas and 2,400 compositions to browse — and **[dual-boot-share](https://github.com/nk12Kumar/dual-boot-share-public)**, one folder Windows and Linux can both write to without eating each other's files.
 
 ## Things you can download
+
+Everything below, with direct download buttons, also lives on one page: **[nk12kumar.github.io/kriven](https://nk12kumar.github.io/kriven/)**.
 
 <table>
   <tr>

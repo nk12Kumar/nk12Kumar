@@ -205,11 +205,11 @@ def main() -> None:
 
         chips = {
             "linkedin": "LinkedIn",
-            "factooooo": "Factooooo — downloads",
+            "site": "All downloads",
             "mail": "nkneeraj12@gmail.com",
         }
         for slug, label in chips.items():
-            icon = "download" if slug == "factooooo" else slug
+            icon = "download" if slug == "site" else slug
             write(ASSETS / "links" / f"{slug}-{theme}.svg", chip(theme, icon, label))
 
         strips = {
