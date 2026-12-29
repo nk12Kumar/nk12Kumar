@@ -16,37 +16,42 @@ Windows first, offline first, one double-click to open. Everything here ships as
 
 > **Open to a Werkstudent role in Düsseldorf.** If your team still runs on spreadsheets, paper lists and one person who remembers how it works, that is exactly the work I want to do — `nkneeraj12@gmail.com`.
 
-<p align="center"><b><a href="#open-source">Open source</a></b> &nbsp;·&nbsp; <b><a href="#things-you-can-download">Downloads</a></b> &nbsp;·&nbsp; <b><a href="#the-workshop">The workshop</a></b> &nbsp;·&nbsp; <b><a href="#stack">Stack</a></b> &nbsp;·&nbsp; <b><a href="#work-with-me">Contact</a></b></p>
+<p align="center"><b><a href="#highlights">Highlights</a></b> &nbsp;·&nbsp; <b><a href="#things-you-can-download">Downloads</a></b> &nbsp;·&nbsp; <b><a href="#the-workshop">The workshop</a></b> &nbsp;·&nbsp; <b><a href="#stack">Stack</a></b> &nbsp;·&nbsp; <b><a href="#work-with-me">Contact</a></b></p>
 
 <p><img src="assets/hero-row.png" width="100%" alt="Three KRIVEN apps side by side: the Factooooo maintenance dashboard, the CachyOS Switch window and the Yazh studio dashboard"></p>
 
 
-## Open source
+## Highlights
 
 <table>
   <tr>
     <td width="50%" valign="top">
+      <a href="https://github.com/nk12Kumar/jeeno-preview"><img src="assets/projects/jeeno.webp" width="100%" alt="Jeeno — the welcome register: a skyline of dim windows with a few lit, and the line 'Good afternoon.'"></a>
+      <h3><img src="assets/logos/jeeno.svg" width="26" height="26" align="absmiddle" alt="">&nbsp; <a href="https://github.com/nk12Kumar/jeeno-preview">Jeeno</a></h3>
+      <p>Your own small AI assistant for Windows 11. It chats, remembers what matters to you, keeps your task list and runs ten tools — search, calculate, remember, plan. Everything it knows stays in one SQLite file on your PC, the API key is sealed with Windows' own encryption, and the interface is built like the machine from the novel it is named after: a cold register, a warm household.</p>
+      <p><sub><b>Electron</b>, TypeScript, node:sqlite · Windows 11 · v0.6.0 · source private, build public · <a href="https://github.com/nk12Kumar/jeeno-preview/releases/latest">Download</a></sub></p>
+    </td>
+    <td width="50%" valign="top">
       <a href="https://github.com/nk12Kumar/factooooo"><img src="assets/projects/factooooo.webp" width="100%" alt="Factooooo dashboard: 24 planned maintenance jobs, 10 completed, 4 overdue"></a>
       <h3><img src="assets/logos/factooooo.svg" width="26" height="26" align="absmiddle" alt="">&nbsp; <a href="https://github.com/nk12Kumar/factooooo">Factooooo</a></h3>
       <p>Maintenance management for a small factory: work orders, machine history, a calendar, spare parts and signed-off PDF reports. One Windows computer, one SQLite file, no server and no account. A demo plant ships with it, so you can click around before trusting it with a real one.</p>
-      <p><sub><b>TypeScript</b>, Electron, React, SQLite · Windows 10 and 11 · source-available, all rights reserved · <a href="https://nk12kumar.github.io/factooooo-preview/">Download</a></sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/nk12Kumar/driftbusters"><img src="assets/projects/driftbusters.webp" width="100%" alt="Driftbusters: stick drift and trigger travel readout for a controller"></a>
-      <h3><img src="assets/logos/driftbusters.svg" width="26" height="26" align="absmiddle" alt="">&nbsp; <a href="https://github.com/nk12Kumar/driftbusters">Driftbusters</a></h3>
-      <p>A bench test for Xbox and PlayStation controllers: stick drift, trigger travel, deadzones, and a printable report for the shop. Answers the only question that matters at 11pm — is the stick drifting, or is it the game?</p>
-      <p><sub><b>Rust</b>, Tauri, React · Windows 10 and 11 · reads the raw HID, no drivers · <a href="https://github.com/nk12Kumar/driftbusters">Source</a></sub></p>
+      <p><sub><b>TypeScript</b>, Electron, React, SQLite · Windows 10 and 11 · v0.17.0 · source-available, all rights reserved · <a href="https://nk12kumar.github.io/factooooo-preview/">Download</a></sub></p>
     </td>
   </tr>
 </table>
 
-Also in the open: **[Enna Ragam?](https://github.com/nk12Kumar/enna-ragam)** — Carnatic raga recognition with 990 ragas and 2,400 compositions to browse — and **[dual-boot-share](https://github.com/nk12Kumar/dual-boot-share-public)**, one folder Windows and Linux can both write to without eating each other's files.
+Also in the open: **[DuelMarket](https://nk12kumar.github.io/duelmarket/)** — a Yu-Gi-Oh! card marketplace for the German market, running on live card data — **[Driftbusters](https://github.com/nk12Kumar/driftbusters)**, a bench test for drifting controllers — **[Enna Ragam?](https://github.com/nk12Kumar/enna-ragam)**, Carnatic raga recognition — and **[dual-boot-share](https://github.com/nk12Kumar/dual-boot-share-public)**, one folder Windows and Linux can both write to.
 
 ## Things you can download
 
 Everything below, with direct download buttons, also lives on one page: **[nk12kumar.github.io/kriven](https://nk12kumar.github.io/kriven/)**.
 
 <table>
+  <tr>
+    <td width="64" align="center"><img src="assets/logos/jeeno.svg" width="36" height="36" alt=""></td>
+    <td><b><a href="https://github.com/nk12Kumar/jeeno-preview/releases/latest">Jeeno</a></b><br>A local-first AI assistant for Windows 11: chat, memory, tasks and ten tools, with the key sealed by Windows and nothing leaving the machine.</td>
+    <td width="104" align="right"><sub>v0.6.0<br>29 Dec 2026</sub></td>
+  </tr>
   <tr>
     <td width="64" align="center"><img src="assets/logos/factooooo.svg" width="36" height="36" alt=""></td>
     <td><b><a href="https://nk12kumar.github.io/factooooo-preview/">Factooooo</a></b><br>A factory's maintenance on one PC: work orders, machine history, calendar, PDF reports. Portable <code>.exe</code>, double-click, done.</td>
@@ -61,6 +66,11 @@ Everything below, with direct download buttons, also lives on one page: **[nk12k
     <td width="64" align="center"><img src="assets/logos/yazh.svg" width="36" height="36" alt=""></td>
     <td><b><a href="https://nk12kumar.github.io/yazh-releases/">Yazh</a></b><br>A calm studio app for veena teachers: students, lessons, fees and practice notes, with the monthly paperwork already filled in.</td>
     <td width="104" align="right"><sub>v1.18.0<br>13 Nov 2026</sub></td>
+  </tr>
+  <tr>
+    <td width="64" align="center"><img src="assets/logos/duel.svg" width="36" height="36" alt=""></td>
+    <td><b><a href="https://nk12kumar.github.io/duelmarket/">DuelMarket</a></b><br>A Yu-Gi-Oh! card marketplace for the German market: browse, wishlist, cart, checkout and order tracking on live card data. Opens in the browser, installs to a phone home screen.</td>
+    <td width="104" align="right"><sub>web<br>live</sub></td>
   </tr>
   <tr>
     <td width="64" align="center"><img src="assets/logos/enna-ragam.svg" width="36" height="36" alt=""></td>
@@ -78,13 +88,18 @@ Everything below, with direct download buttons, also lives on one page: **[nk12k
     <td width="104" align="right"><sub>v0.2.0<br>2 Dec 2026</sub></td>
   </tr>
   <tr>
+    <td width="64" align="center"><img src="assets/logos/driftbusters.svg" width="36" height="36" alt=""></td>
+    <td><b><a href="https://github.com/nk12Kumar/driftbusters">Driftbusters</a></b><br>A bench test for Xbox and PlayStation controllers: stick drift, trigger travel, deadzones, and a printable report for the shop.</td>
+    <td width="104" align="right"><sub>v1.0.0<br>22 Nov 2026</sub></td>
+  </tr>
+  <tr>
     <td width="64" align="center"><img src="assets/logos/kisukisu.svg" width="36" height="36" alt=""></td>
-    <td><b><a href="https://github.com/nk12Kumar/kisukisu-project">KisuKisu</a></b><br>A small end-to-end encrypted messenger for a group of friends who would rather not be the product. In development: the design and security model are public, the code stays private.</td>
+    <td><b><a href="https://github.com/nk12Kumar/kisukisu-project">KisuKisu</a></b><br>A small end-to-end encrypted messenger for a group of friends who would rather not be the product. Design and security model are public; the code stays private.</td>
     <td width="104" align="right"><sub>—</sub></td>
   </tr>
 </table>
 
-<sub>Thirty-seven releases across everything on this page — the newest is MEP v1.1. Every Windows download is a single file: no installer, no account, no admin rights.</sub>
+<sub>Forty-two releases across everything on this page — the newest is Jeeno v0.6.0. Every Windows download is a single file: no installer, no account, no admin rights.</sub>
 
 ## The workshop
 

@@ -112,6 +112,8 @@ LETTERS = {
     "lilt": "L",
     "dual-boot": "S",
     "mep": "M",
+    "jeeno": "✦",
+    "duel": "◈",
 }
 
 LOGOS = {
@@ -124,6 +126,8 @@ LOGOS = {
     "lilt": ("#7dd3fc", "#0c3550"),
     "dual-boot": ("#94a3b8", "#1e293b"),
     "mep": ("#60a5fa", "#0c1a3a"),
+    "jeeno": ("#d8b25a", "#3d3413"),
+    "duel": ("#e3c06a", "#4a2f0b"),
 }
 
 
