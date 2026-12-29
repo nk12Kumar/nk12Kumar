@@ -18,7 +18,7 @@ Windows first, offline first, one double-click to open. Everything here ships as
 
 <p align="center"><b><a href="#highlights">Highlights</a></b> &nbsp;·&nbsp; <b><a href="#things-you-can-download">Downloads</a></b> &nbsp;·&nbsp; <b><a href="#the-workshop">The workshop</a></b> &nbsp;·&nbsp; <b><a href="#stack">Stack</a></b> &nbsp;·&nbsp; <b><a href="#work-with-me">Contact</a></b></p>
 
-<p><img src="assets/hero-row.png" width="100%" alt="Three KRIVEN apps side by side: the Factooooo maintenance dashboard, the CachyOS Switch window and the Yazh studio dashboard"></p>
+<p><img src="assets/hero-strip.png" width="100%" alt="Three KRIVEN apps side by side: the Factooooo maintenance dashboard, the Jeeno assistant register and the Yazh studio dashboard"></p>
 
 
 ## Highlights

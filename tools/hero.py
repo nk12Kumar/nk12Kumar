@@ -72,9 +72,9 @@ def main() -> None:
 
     card(canvas, ASSETS / "projects" / "factooooo.webp", (20, 96, 440, 248))
     card(canvas, ASSETS / "projects" / "yazh.webp", (1140, 96, 440, 248))
-    card(canvas, ASSETS / "projects" / "cachyos.webp", (480, 30, 640, 360), radius=24)
+    card(canvas, ASSETS / "projects" / "jeeno.webp", (480, 30, 640, 360), radius=24)
 
-    out = ASSETS / "hero-row.png"
+    out = ASSETS / "hero-strip.png"
     canvas.save(out, "PNG", optimize=True)
     print("  assets/hero.png", out.stat().st_size // 1024, "KB")
 
