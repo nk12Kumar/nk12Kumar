@@ -132,4 +132,4 @@ TypeScript first, but the tool has to fit the job — sometimes that is a 12 MB 
 
 I'm studying **Elektro- und Informationstechnik (Mechatronik)** at Hochschule Düsseldorf and looking for a **Werkstudent** position where maintenance data, automation and honest tooling matter. If you have a workshop, a factory floor or a spreadsheet everybody secretly hates, I'd like to hear about it.
 
-**[LinkedIn](https://www.linkedin.com/in/neeraj-kumar-neelamegam-314521428)** · **[nkneeraj12@gmail.com](mailto:nkneeraj12@gmail.com)** · Düsseldorf, Germany
+**[LinkedIn](https://www.linkedin.com/in/neeraj-kumar-neelamegam-314521428)** · `nkneeraj12@gmail.com` · **[Write to me](https://nk12kumar.github.io/kriven/#contact)** · Düsseldorf, Germany
