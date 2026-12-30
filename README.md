@@ -28,8 +28,8 @@ Windows first, offline first, one double-click to open. Everything here ships as
     <td width="50%" valign="top">
       <a href="https://github.com/nk12Kumar/jeeno-preview"><img src="assets/projects/jeeno.webp" width="100%" alt="Jeeno — the welcome register: a skyline of dim windows with a few lit, and the line 'Good afternoon.'"></a>
       <h3><img src="assets/logos/jeeno.svg" width="26" height="26" align="absmiddle" alt="">&nbsp; <a href="https://github.com/nk12Kumar/jeeno-preview">Jeeno</a></h3>
-      <p>Your own small AI assistant for Windows 11. It chats, remembers what matters to you, keeps your task list and runs ten tools — search, calculate, remember, plan. Everything it knows stays in one SQLite file on your PC, the API key is sealed with Windows' own encryption, and the interface is built like the machine from the novel it is named after: a cold register, a warm household.</p>
-      <p><sub><b>Electron</b>, TypeScript, node:sqlite · Windows 11 · v0.6.0 · source private, build public · <a href="https://github.com/nk12Kumar/jeeno-preview/releases/latest">Download</a></sub></p>
+      <p>Your own small AI assistant for Windows 11. It chats, remembers what matters to you, keeps your task list and runs ten tools — search, calculate, remember, plan. Everything it knows stays in one SQLite file on your PC, the API key is sealed with Windows' own encryption, and since 0.10.0 it also learns *how* you want to be answered — say "keep it shorter, no bullets" once and it sticks. The interface is built like the machine from the novel it is named after: a cold register, a warm household.</p>
+      <p><sub><b>Electron</b>, TypeScript, node:sqlite · Windows 11 · v0.10.0 · source private, build public · <a href="https://github.com/nk12Kumar/jeeno-preview/releases/latest">Download</a></sub></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/nk12Kumar/factooooo"><img src="assets/projects/factooooo.webp" width="100%" alt="Factooooo dashboard: 24 planned maintenance jobs, 10 completed, 4 overdue"></a>
@@ -40,7 +40,7 @@ Windows first, offline first, one double-click to open. Everything here ships as
   </tr>
 </table>
 
-Also in the open: **[DuelMarket](https://nk12kumar.github.io/duelmarket/)** — a Yu-Gi-Oh! card marketplace for the German market, running on live card data — **[Driftbusters](https://github.com/nk12Kumar/driftbusters)**, a bench test for drifting controllers — **[Enna Ragam?](https://github.com/nk12Kumar/enna-ragam)**, Carnatic raga recognition — and **[dual-boot-share](https://github.com/nk12Kumar/dual-boot-share-public)**, one folder Windows and Linux can both write to.
+Also in the open: **DuelMarket** — a Yu-Gi-Oh! card marketplace for the German market, in development — **[Driftbusters](https://github.com/nk12Kumar/driftbusters)**, a bench test for drifting controllers — **[Enna Ragam?](https://github.com/nk12Kumar/enna-ragam)**, Carnatic raga recognition — and **[dual-boot-share](https://github.com/nk12Kumar/dual-boot-share-public)**, one folder Windows and Linux can both write to.
 
 ## Things you can download
 
@@ -49,8 +49,8 @@ Everything below, with direct download buttons, also lives on one page: **[nk12k
 <table>
   <tr>
     <td width="64" align="center"><img src="assets/logos/jeeno.svg" width="36" height="36" alt=""></td>
-    <td><b><a href="https://github.com/nk12Kumar/jeeno-preview/releases/latest">Jeeno</a></b><br>A local-first AI assistant for Windows 11: chat, memory, tasks and ten tools, with the key sealed by Windows and nothing leaving the machine.</td>
-    <td width="104" align="right"><sub>v0.6.0<br>29 Dec 2026</sub></td>
+    <td><b><a href="https://github.com/nk12Kumar/jeeno-preview/releases/latest">Jeeno</a></b><br>A local-first AI assistant for Windows 11: chat, memory, tasks, eleven tools and a style it learns from your corrections — with the key sealed by Windows and nothing leaving the machine.</td>
+    <td width="104" align="right"><sub>v0.10.0<br>30 Dec 2026</sub></td>
   </tr>
   <tr>
     <td width="64" align="center"><img src="assets/logos/factooooo.svg" width="36" height="36" alt=""></td>
@@ -69,8 +69,8 @@ Everything below, with direct download buttons, also lives on one page: **[nk12k
   </tr>
   <tr>
     <td width="64" align="center"><img src="assets/logos/duel.svg" width="36" height="36" alt=""></td>
-    <td><b><a href="https://nk12kumar.github.io/duelmarket/">DuelMarket</a></b><br>A Yu-Gi-Oh! card marketplace for the German market: browse, wishlist, cart, checkout and order tracking on live card data. Opens in the browser, installs to a phone home screen.</td>
-    <td width="104" align="right"><sub>web<br>live</sub></td>
+    <td><b>DuelMarket</b><br>A Yu-Gi-Oh! card marketplace for the German market: browse, wishlist, cart, checkout and order tracking on live card data. In development — the source is private and the demo is not published yet.</td>
+    <td width="104" align="right"><sub>in<br>development</sub></td>
   </tr>
   <tr>
     <td width="64" align="center"><img src="assets/logos/enna-ragam.svg" width="36" height="36" alt=""></td>
@@ -99,7 +99,7 @@ Everything below, with direct download buttons, also lives on one page: **[nk12k
   </tr>
 </table>
 
-<sub>Forty-two releases across everything on this page — the newest is Jeeno v0.6.0. Every Windows download is a single file: no installer, no account, no admin rights.</sub>
+<sub>Forty-six releases across everything on this page — the newest is Jeeno v0.10.0. Every Windows download is a single file: no installer, no account, no admin rights.</sub>
 
 ## The workshop
 
