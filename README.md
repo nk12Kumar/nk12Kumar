@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/neeraj-kumar-neelamegam-314521428"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/linkedin-dark.svg"><img src="assets/links/linkedin-light.svg" alt="LinkedIn" height="40"></picture></a>
+  <a href="www.linkedin.com/in/neeraj-kumar-neelamegam-897092170"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/linkedin-dark.svg"><img src="assets/links/linkedin-light.svg" alt="LinkedIn" height="40"></picture></a>
   <a href="https://nk12kumar.github.io/kriven/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/site-dark.svg"><img src="assets/links/site-light.svg" alt="All downloads" height="40"></picture></a>
   <a href="https://nk12kumar.github.io/kriven/#contact"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/mail-dark.svg"><img src="assets/links/mail-light.svg" alt="nkneeraj12@gmail.com" height="40"></picture></a>
 </p>
